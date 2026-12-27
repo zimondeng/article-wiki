@@ -73,6 +73,21 @@ FxEmbed（读取公开推文内容的接口）不能列出收藏，也不要用�
 3. 转不了就在摘要里写明这条视频没能转成文字，不要编造视频内容。
 4. 视频摘要用简体中文，只概括视频里实际说到的内容。
 
+
+## 读取小红书、B站和 Reddit
+
+用户发来小红书、B站或 Reddit 的链接，或要求读取这些平台的内容时，用本机已安装的 Agent-Reach 1.6.3（`/home/box/.local/bin/agent-reach`，来源 https://github.com/Panniantong/Agent-Reach ，调研版本提交 af15a76c4a1debb6246e5d99cef1af0535bd56e3）。命令输出是 JSON。先看 `ok`、`items` 和 `error`。`ok` 为 false，或正文为空时，写明实际错误，不要编造正文、评论或视频内容。
+
+只搜索和读取。不发帖、不评论、不点赞、不私信。不要运行 `agent-reach login`，也不要复制浏览器登录态，除非用户明确要求登录。需要登录时，说明该平台当前读不到，并写明原因。不要向用户要密码。
+
+- 小红书：`agent-reach xiaohongshu search <关键词>`，`agent-reach xiaohongshu read <带 xsec_token 的完整笔记链接>`，`agent-reach xiaohongshu comments <带 xsec_token 的完整笔记链接>`。可以读笔记正文和已经加载出来的评论，不是全部评论。图片和视频没有单独导出。2026-12-27 在本机未登录时，搜索返回 `NEED_LOGIN`。
+- B站：`agent-reach bilibili search <关键词>`，`agent-reach bilibili read <BV号或链接>`，`agent-reach bilibili subtitle <BV号或链接>`。`read` 返回标题、作者、简介和统计，不是视频画面本身。没有评论动作，也没有视频文件下载。字幕可能需要登录。2026-12-27 在本机未登录时，搜索和读取一条公开视频的标题与简介成功。
+- Reddit：`agent-reach reddit search <关键词>`，`agent-reach reddit read <帖子链接或编号>`。`read` 会带上它实际返回的顶部评论，不保证全文或全部评论。2026-12-27 在本机，公开网页搜索没有可用内容，默认搜索在 30 秒内超时。失败时如实说明，不要反复重试。
+
+也可以用 `agent-reach read <链接>`，由链接自动选择渠道。
+
+把实际读到的原文保存到 `raw/links/<内容编号>/`。小红书、B站和 Reddit 没有 X 帖子编号时，用平台加内容编号，例如 `bilibili-BV19gtG6wERa`。再按上面的摘要页规则写 `wiki/articles/<内容编号>.md`，并更新目录和操作记录。摘要里区分已经读到的正文、部分评论，以及没有读到的图片、视频或完整评论。
+
 ## 写入之后
 
 每收录一条内容，更新对应摘要页和 `wiki/index.md`，并向 `wiki/log.md` 追加一条。同一条内容再次处理时更新原页，不要另起一页互相矛盾的记录。提交并推送到本仓库的 `main` 分支，只提交这份 wiki 的改动。
