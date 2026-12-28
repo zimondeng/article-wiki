@@ -2,7 +2,7 @@
 
 - 作者：Abdullah
 - 公众号：机器之魂
-- 原文：[微信公众号文章](https://mp.weixin.qq.com/s/MPgXRZuxlSn1a05ph8RKTg)
+- 长文：[微信公众号文章](https://mp.weixin.qq.com/s/MPgXRZuxlSn1a05ph8RKTg)
 - 英文来源：[Medium 原文](https://medium.com/@buzzgrewal/ai-agents-dont-need-vector-search-anymore-inside-the-agentic-search-stack-replacing-rag-in-2026-58efcabe4f6f)
 - 发布时间：2026-11-14 06:08（北京时间）
 - 收录日期：2026-12-28
