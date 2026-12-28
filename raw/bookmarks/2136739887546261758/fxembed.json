@@ -1,0 +1,112 @@
+{
+  "status": {
+    "type": "status",
+    "url": "https://x.com/Suercha007/status/2136739887546261758",
+    "id": "2136739887546261758",
+    "text": "AI Agent 的记忆，为什么一定要整一套向量数据库呢？\n\nMemvid这个项目挺猛，17.5k stars了，它把数据、embedding、全文索引、向量索引、时间线和元数据，全部塞进一个 `.mv2` 文件里，很有意思。\n\n这么做有以下好处:\n· 无服务端、无数据库、无 sidecar，拷一个文件就能带走记忆\n· 追加写入不可变 Smart Frame，能回放、回滚、分支，给 Agent 一条“可穿越的记忆时间线”\n· 文本、PDF、图片、音频、视频都能进，本地离线也能检索\n· Rust 核心，Apache-2.0，提供 Python / Node.js / Rust SDK 和 CLI\n· 官方 benchmark 称 LoCoMo 上比同类高 35%，P50 检索 0.025ms\n\n它不是把 RAG 再包一层，而是把“记忆”做成一种可携带的文件格式。Agent 换机器、换模型、换云，记忆还是那一个文件。\n\nGitHub：https://github.com/memvid/memvid",
+    "raw_text": {
+      "text": "AI Agent 的记忆，为什么一定要整一套向量数据库呢？\n\nMemvid这个项目挺猛，17.5k stars了，它把数据、embedding、全文索引、向量索引、时间线和元数据，全部塞进一个 `.mv2` 文件里，很有意思。\n\n这么做有以下好处:\n· 无服务端、无数据库、无 sidecar，拷一个文件就能带走记忆\n· 追加写入不可变 Smart Frame，能回放、回滚、分支，给 Agent 一条“可穿越的记忆时间线”\n· 文本、PDF、图片、音频、视频都能进，本地离线也能检索\n· Rust 核心，Apache-2.0，提供 Python / Node.js / Rust SDK 和 CLI\n· 官方 benchmark 称 LoCoMo 上比同类高 35%，P50 检索 0.025ms\n\n它不是把 RAG 再包一层，而是把“记忆”做成一种可携带的文件格式。Agent 换机器、换模型、换云，记忆还是那一个文件。\n\nGitHub：https://t.co/meq8gx4npE",
+      "display_text_range": [
+        0,
+        444
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            421,
+            444
+          ],
+          "original": "https://t.co/meq8gx4npE",
+          "replacement": "https://github.com/memvid/memvid",
+          "display": "github.com/memvid/memvid"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "Suercha007",
+      "url": "https://x.com/Suercha007",
+      "id": "2107806916454109184",
+      "followers": 6855,
+      "following": 3306,
+      "likes": 5518,
+      "media_count": 235,
+      "statuses": 8253,
+      "name": "苏茶",
+      "description": "👩🏻‍💻 7 年AI程序员，FDE 进行中\n💻 关注AI动态，干货分享，知识图谱、Agent、AI落地\n📝 日常吐槽",
+      "raw_description": {
+        "text": "👩🏻‍💻 7 年AI程序员，FDE 进行中\n💻 关注AI动态，干货分享，知识图谱、Agent、AI落地\n📝 日常吐槽",
+        "facets": []
+      },
+      "location": "南京",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2107814644832505857/rAZ-3lH6_200x200.jpg",
+      "joined": "Wed Oct 07 12:20:00 +0000 2026",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 16,
+    "reposts": 19,
+    "likes": 204,
+    "bookmarks": 233,
+    "quotes": 0,
+    "embed_card": "tweet",
+    "created_at": "Sat Dec 26 08:24:22 +0000 2026",
+    "created_timestamp": 1798273462,
+    "views": 12410,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "zh",
+    "replying_to": null,
+    "media": {},
+    "card": {
+      "url": "https://github.com/memvid/memvid",
+      "title": "GitHub - memvid/memvid: Memory layer for AI Agents. Replace complex RAG pipelines with a serverle...",
+      "description": "Memory layer for AI Agents. Replace complex RAG pipelines with a serverless, single-file memory layer. Give your agents instant retrieval and long-term memory. - memvid/memvid",
+      "domain": "github.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2135747647277256705/cxdgzuOx?format=jpg&name=800x419"
+      }
+    },
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "thread": null,
+  "author": {
+    "screen_name": "Suercha007",
+    "url": "https://x.com/Suercha007",
+    "id": "2107806916454109184",
+    "followers": 6855,
+    "following": 3306,
+    "likes": 5518,
+    "media_count": 235,
+    "statuses": 8253,
+    "name": "苏茶",
+    "description": "👩🏻‍💻 7 年AI程序员，FDE 进行中\n💻 关注AI动态，干货分享，知识图谱、Agent、AI落地\n📝 日常吐槽",
+    "raw_description": {
+      "text": "👩🏻‍💻 7 年AI程序员，FDE 进行中\n💻 关注AI动态，干货分享，知识图谱、Agent、AI落地\n📝 日常吐槽",
+      "facets": []
+    },
+    "location": "南京",
+    "banner_url": "",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2107814644832505857/rAZ-3lH6_200x200.jpg",
+    "joined": "Wed Oct 07 12:20:00 +0000 2026",
+    "protected": false,
+    "website": null,
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "type": "profile"
+  },
+  "code": 200
+}
