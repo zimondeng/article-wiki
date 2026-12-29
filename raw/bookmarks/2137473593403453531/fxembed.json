@@ -1,0 +1,111 @@
+{
+  "status": {
+    "type": "status",
+    "url": "https://x.com/SleepyFishi/status/2137473593403453531",
+    "id": "2137473593403453531",
+    "text": "卧槽！！以后做自媒体，连每天蹲在推特上找选题这件事都能外包给 AI 了！！！🤯\n\nGitHub 上挖到一个狂揽 12.7 万 Star 的开源项目，Agent Reach。\n\n给 Codex、Claude Code 装上这玩意儿，就能解锁一大堆玩法👇\n\n🐦 X：扒对标博主的推文，分析爆款选题和写作风格\n\n📕 小红书：搜热门笔记，去评论区挖真实需求\n\n📺 YouTube、B站：提取视频字幕，把几十分钟的视频整理成干货\n\n👽 Reddit：蹲海外老哥分享的 AI 骚操作、隐藏玩法和羊毛\n\n🐙 GitHub：挖开源项目，顺便翻翻 Issues，看看有没有什么坑\n\n我还想到一个更骚的玩法，专门用它来挖中英文互联网之间的信息差。\n\n直接把这段提示词丢给 AI 👇\n\n「搜索过去24小时 Reddit、X、GitHub 上值得关注的 AI 新工具、开源项目和实用技巧，再搜索中文社区的相关讨论。\n\n优先筛选海外讨论热度较高、中文圈暂时还比较少人分享的内容。\n\n给我整理10个值得发推的选题，附上原始链接、核心价值、目标受众以及一个有传播潜力的原创切入角度。\n\n没有足够的优质选题就少给，别硬凑。」\n\n再搭配定时任务，每天早上起床就能收到一份专属选题日报。\n\n🔥 懒人安装方式，把下面这句话发给能执行本地命令的 AI：\n\n帮我按照官方文档安装 Agent Reach，安装完成后检测各个平台的可用状态。\n\nhttps://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md\n\n项目地址：\nhttps://github.com/Panniantong/Agent-Reach\n\n本地版免费开源，部分平台需要登录，X 功能目前还在实验阶段，云端版按量收费。\n\n以前每天刷三个小时推特，美其名曰找素材。\n\n现在好了，连最后一个上班摸鱼的正当理由都被 AI 干没了。😂",
+    "raw_text": {
+      "text": "卧槽！！以后做自媒体，连每天蹲在推特上找选题这件事都能外包给 AI 了！！！🤯\n\nGitHub 上挖到一个狂揽 12.7 万 Star 的开源项目，Agent Reach。\n\n给 Codex、Claude Code 装上这玩意儿，就能解锁一大堆玩法👇\n\n🐦 X：扒对标博主的推文，分析爆款选题和写作风格\n\n📕 小红书：搜热门笔记，去评论区挖真实需求\n\n📺 YouTube、B站：提取视频字幕，把几十分钟的视频整理成干货\n\n👽 Reddit：蹲海外老哥分享的 AI 骚操作、隐藏玩法和羊毛\n\n🐙 GitHub：挖开源项目，顺便翻翻 Issues，看看有没有什么坑\n\n我还想到一个更骚的玩法，专门用它来挖中英文互联网之间的信息差。\n\n直接把这段提示词丢给 AI 👇\n\n「搜索过去24小时 Reddit、X、GitHub 上值得关注的 AI 新工具、开源项目和实用技巧，再搜索中文社区的相关讨论。\n\n优先筛选海外讨论热度较高、中文圈暂时还比较少人分享的内容。\n\n给我整理10个值得发推的选题，附上原始链接、核心价值、目标受众以及一个有传播潜力的原创切入角度。\n\n没有足够的优质选题就少给，别硬凑。」\n\n再搭配定时任务，每天早上起床就能收到一份专属选题日报。\n\n🔥 懒人安装方式，把下面这句话发给能执行本地命令的 AI：\n\n帮我按照官方文档安装 Agent Reach，安装完成后检测各个平台的可用状态。\n\nhttps://t.co/2D6pOxECbX\n\n项目地址：\nhttps://t.co/0M503TqXX8\n\n本地版免费开源，部分平台需要登录，X 功能目前还在实验阶段，云端版按量收费。\n\n以前每天刷三个小时推特，美其名曰找素材。\n\n现在好了，连最后一个上班摸鱼的正当理由都被 AI 干没了。😂",
+      "display_text_range": [
+        0,
+        758
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            600,
+            623
+          ],
+          "original": "https://t.co/2D6pOxECbX",
+          "replacement": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md",
+          "display": "raw.githubusercontent.com/Panniantong/Ag…"
+        },
+        {
+          "type": "url",
+          "indices": [
+            631,
+            654
+          ],
+          "original": "https://t.co/0M503TqXX8",
+          "replacement": "https://github.com/Panniantong/Agent-Reach",
+          "display": "github.com/Panniantong/Ag…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "SleepyFishi",
+      "url": "https://x.com/SleepyFishi",
+      "id": "2120054449343541248",
+      "followers": 2486,
+      "following": 499,
+      "likes": 75,
+      "media_count": 50,
+      "statuses": 1169,
+      "name": "困困小鱼",
+      "description": "🐟 困困小鱼｜专注流量玩法 + AI\n研究爆款内容，拆解流量密码\n分享新媒体运营、实操干货、搞钱思路\n持续输出有价值的内容 🚀",
+      "raw_description": {
+        "text": "🐟 困困小鱼｜专注流量玩法 + AI\n研究爆款内容，拆解流量密码\n分享新媒体运营、实操干货、搞钱思路\n持续输出有价值的内容 🚀",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2120054449343541248/1796037161",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2120425000306147328/ebCbjFlg_200x200.jpg",
+      "joined": "Tue Nov 10 07:55:29 +0000 2026",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 13,
+    "reposts": 3,
+    "likes": 22,
+    "bookmarks": 13,
+    "quotes": 0,
+    "embed_card": "tweet",
+    "created_at": "Mon Dec 28 08:59:51 +0000 2026",
+    "created_timestamp": 1798448391,
+    "views": 3738,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "zh",
+    "replying_to": null,
+    "media": {},
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "thread": null,
+  "author": {
+    "screen_name": "SleepyFishi",
+    "url": "https://x.com/SleepyFishi",
+    "id": "2120054449343541248",
+    "followers": 2486,
+    "following": 499,
+    "likes": 75,
+    "media_count": 50,
+    "statuses": 1169,
+    "name": "困困小鱼",
+    "description": "🐟 困困小鱼｜专注流量玩法 + AI\n研究爆款内容，拆解流量密码\n分享新媒体运营、实操干货、搞钱思路\n持续输出有价值的内容 🚀",
+    "raw_description": {
+      "text": "🐟 困困小鱼｜专注流量玩法 + AI\n研究爆款内容，拆解流量密码\n分享新媒体运营、实操干货、搞钱思路\n持续输出有价值的内容 🚀",
+      "facets": []
+    },
+    "location": "",
+    "banner_url": "https://pbs.twimg.com/profile_banners/2120054449343541248/1796037161",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2120425000306147328/ebCbjFlg_200x200.jpg",
+    "joined": "Tue Nov 10 07:55:29 +0000 2026",
+    "protected": false,
+    "website": null,
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "type": "profile"
+  },
+  "code": 200
+}

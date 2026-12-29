@@ -1,0 +1,238 @@
+{
+  "status": {
+    "type": "status",
+    "url": "https://x.com/Yeeooc3/status/2137194540750770412",
+    "id": "2137194540750770412",
+    "text": "整理了土豆姐（@poteto）分享的 「如何搭建自己的 AI 软件工厂」，从需求收集、任务拆解，到多 Agent 协作、云端并行开发和自动化验证，让多个 AI Agent 像一支真正的软件开发团队一样协同工作。\n\n最值得借鉴的是，如何建立一套值得信赖的自动化开发机制，即使你合上电脑去睡觉，Agent 依然能自主编写代码、验证结果、修复问题并完成交付。\n\n非常适合想要搭建多 Agent 协作体系、提升 AI 编程效率的朋友，推荐收藏阅读。",
+    "raw_text": {
+      "text": "整理了土豆姐（@poteto）分享的 「如何搭建自己的 AI 软件工厂」，从需求收集、任务拆解，到多 Agent 协作、云端并行开发和自动化验证，让多个 AI Agent 像一支真正的软件开发团队一样协同工作。\n\n最值得借鉴的是，如何建立一套值得信赖的自动化开发机制，即使你合上电脑去睡觉，Agent 依然能自主编写代码、验证结果、修复问题并完成交付。\n\n非常适合想要搭建多 Agent 协作体系、提升 AI 编程效率的朋友，推荐收藏阅读。",
+      "display_text_range": [
+        0,
+        220
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            7,
+            14
+          ],
+          "original": "poteto",
+          "id": "2832427459"
+        },
+        {
+          "type": "media",
+          "indices": [
+            151,
+            174
+          ],
+          "id": "2137092084557565952",
+          "display": "pic.x.com/vIuAVWfNnk",
+          "original": "https://t.co/vIuAVWfNnk",
+          "replacement": "https://x.com/Yeeooc3/status/2137194540750770412/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            151,
+            174
+          ],
+          "id": "2137092084565987328",
+          "display": "pic.x.com/vIuAVWfNnk",
+          "original": "https://t.co/vIuAVWfNnk",
+          "replacement": "https://x.com/Yeeooc3/status/2137194540750770412/photo/2"
+        },
+        {
+          "type": "media",
+          "indices": [
+            151,
+            174
+          ],
+          "id": "2137092084574388224",
+          "display": "pic.x.com/vIuAVWfNnk",
+          "original": "https://t.co/vIuAVWfNnk",
+          "replacement": "https://x.com/Yeeooc3/status/2137194540750770412/photo/3"
+        },
+        {
+          "type": "media",
+          "indices": [
+            151,
+            174
+          ],
+          "id": "2137092084553449472",
+          "display": "pic.x.com/vIuAVWfNnk",
+          "original": "https://t.co/vIuAVWfNnk",
+          "replacement": "https://x.com/Yeeooc3/status/2137194540750770412/photo/4"
+        },
+        {
+          "type": "media",
+          "indices": [
+            151,
+            174
+          ],
+          "id": "2137092084582821888",
+          "display": "pic.x.com/vIuAVWfNnk",
+          "original": "https://t.co/vIuAVWfNnk",
+          "replacement": "https://x.com/Yeeooc3/status/2137194540750770412/photo/5"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "Yeeooc3",
+      "url": "https://x.com/Yeeooc3",
+      "id": "1722686619533099008",
+      "followers": 1032,
+      "following": 149,
+      "likes": 515,
+      "media_count": 30,
+      "statuses": 340,
+      "name": "Yoe",
+      "description": "Build with Al, grow with content🐾\n内容营销 ✕ AI x Growth 🫧\n分享好用的AI工具🛠️｜用AI放大内容杠杆",
+      "raw_description": {
+        "text": "Build with Al, grow with content🐾\n内容营销 ✕ AI x Growth 🫧\n分享好用的AI工具🛠️｜用AI放大内容杠杆",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1722686619533099008/1797537684",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2133583190061375489/cfIAYthC_200x200.jpg",
+      "joined": "Thu Nov 09 18:44:40 +0000 2023",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 70,
+    "reposts": 207,
+    "likes": 1152,
+    "bookmarks": 1475,
+    "quotes": 9,
+    "embed_card": "summary_large_image",
+    "created_at": "Sun Dec 27 14:31:00 +0000 2026",
+    "created_timestamp": 1798381860,
+    "possibly_sensitive": false,
+    "views": 76639,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "zh",
+    "replying_to": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2137092084557565952",
+          "url": "https://pbs.twimg.com/media/Hah57ZhaUAAUEiA.jpg?name=orig",
+          "width": 1301,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "id": "2137092084565987328",
+          "url": "https://pbs.twimg.com/media/Hah57Zja0AAcQaf.jpg?name=orig",
+          "width": 1301,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "id": "2137092084574388224",
+          "url": "https://pbs.twimg.com/media/Hah57ZlbAAA05iL.jpg?name=orig",
+          "width": 1301,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "id": "2137092084553449472",
+          "url": "https://pbs.twimg.com/media/Hah57ZgbgAAMKUb.jpg?name=orig",
+          "width": 1301,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "id": "2137092084582821888",
+          "url": "https://pbs.twimg.com/media/Hah57ZnbsAA_m2j.jpg?name=orig",
+          "width": 1301,
+          "height": 2048
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2137092084557565952",
+          "url": "https://pbs.twimg.com/media/Hah57ZhaUAAUEiA.jpg?name=orig",
+          "width": 1301,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "id": "2137092084565987328",
+          "url": "https://pbs.twimg.com/media/Hah57Zja0AAcQaf.jpg?name=orig",
+          "width": 1301,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "id": "2137092084574388224",
+          "url": "https://pbs.twimg.com/media/Hah57ZlbAAA05iL.jpg?name=orig",
+          "width": 1301,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "id": "2137092084553449472",
+          "url": "https://pbs.twimg.com/media/Hah57ZgbgAAMKUb.jpg?name=orig",
+          "width": 1301,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "id": "2137092084582821888",
+          "url": "https://pbs.twimg.com/media/Hah57ZnbsAA_m2j.jpg?name=orig",
+          "width": 1301,
+          "height": 2048
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/2137194540750770412/Hah57ZhaUAAUEiA/Hah57Zja0AAcQaf/Hah57ZlbAAA05iL/Hah57ZgbgAAMKUb",
+          "webp": "https://mosaic.fxtwitter.com/webp/2137194540750770412/Hah57ZhaUAAUEiA/Hah57Zja0AAcQaf/Hah57ZlbAAA05iL/Hah57ZgbgAAMKUb"
+        }
+      }
+    },
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "thread": null,
+  "author": {
+    "screen_name": "Yeeooc3",
+    "url": "https://x.com/Yeeooc3",
+    "id": "1722686619533099008",
+    "followers": 1032,
+    "following": 149,
+    "likes": 515,
+    "media_count": 30,
+    "statuses": 340,
+    "name": "Yoe",
+    "description": "Build with Al, grow with content🐾\n内容营销 ✕ AI x Growth 🫧\n分享好用的AI工具🛠️｜用AI放大内容杠杆",
+    "raw_description": {
+      "text": "Build with Al, grow with content🐾\n内容营销 ✕ AI x Growth 🫧\n分享好用的AI工具🛠️｜用AI放大内容杠杆",
+      "facets": []
+    },
+    "location": "",
+    "banner_url": "https://pbs.twimg.com/profile_banners/1722686619533099008/1797537684",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2133583190061375489/cfIAYthC_200x200.jpg",
+    "joined": "Thu Nov 09 18:44:40 +0000 2023",
+    "protected": false,
+    "website": null,
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "type": "profile"
+  },
+  "code": 200
+}

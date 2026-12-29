@@ -1,0 +1,204 @@
+{
+  "status": {
+    "type": "status",
+    "url": "https://x.com/szw666888/status/2137357470221943044",
+    "id": "2137357470221943044",
+    "text": "完了！！土豆姐（@poteto）也逃不过被“蒸馏”的命运😭。\n\n整理出了她调教 AI Agent 的 43 个高频词、以及出圈的“许愿式编程”原话，还有 pstack 插件的核心心法全整理齐了。\n\n看这一篇就够，全是硬货。\n\n1. 工程、验证与催命黑话\n\nshift left（发现错误立刻把检查前移）\nempirical（必须实证验证，不能嘴上说 it works）\nempirically prove / boot and verify（实证跑通并启动验证）\nrestate in your own words（让 Agent 先用自己的话复述目标和问题）\nimplicit invariants（隐式不变量）\nimplicit state machines（隐式状态机）\nlint rule（Lint 规则）\ndeterministic checks（确定性检查）\nformal verification（形式化验证）\nproperty based testing（基于属性的测试）\nfuzzing（模糊测试）\ngardening（定期整理代码库，让它对 Agent 更友好、更省 Token）\nswarm it（集群并发上）\nmegacook（猛猛出活）\neffort max（算力拉满）\nmake no mistakes（零失误）\nmaximum entropy（最大熵）\n\n2. “许愿式编程”：\n\n她原话叫 your prompts should feel a little delusional（你的提示词应该带点妄想感），直接给模型甩极端目标：\n\nmake this 100x faster（把这玩意提速 100 倍）\n\ndelete half the codebase without breaking anything（删掉一半代码库，还不准搞坏任何功能）\n\nturn every bug we've ever fixed into a property test（把我们修过的每个 Bug 都变成属性测试）\n\nfind all implicit invariants, formally prove them or find counterexamples（找出所有隐式不变量，要么形式化证明，要么找出反例）\n\n只要你品味够好，甚至可以直接提结果要求，让模型自己想办法搞定：\n\nmake it really fast（把它搞得非常快）\n\nthis shit keeps breaking（这破玩意老是崩）\n\nneeds to support 1,000 concurrent players（必须扛住 1000 个玩家并发）\n\n3. 3A 游戏设计与数值策划黑话（专门用来“吼” Agent 拉满细节质感）\n\nfavor the shooter（优先判定开枪者）\nbullet magnetism（子弹吸附）\nhit confirmation（命中反馈）\nsound occlusion（声音遮挡）\naudio prioritization（音频优先级）\nsilhouette readability（剪影可读性）\nair strafing（空中加速）\nmomentum preservation（动量保持）\ninput buffering（输入缓冲）\nthe 40 second rule（40秒法则）\nvisual weenies（视觉锚点）\nsightlines（视线引导）\nweight transfer（重心转移）\ndrift forgiveness（漂移容错）\nactive ragdolls（动态布娃娃）\nsystemic interactions（系统性交互）\ndiegetic ui（沉浸式 UI）\naudio ducking（音频闪避）\nloot gradient（掉落梯度）\nvariable ratio rewards（变比率奖励）\npity timer（保底机制）\neconomy sink（经济回收池）\nencumbrance（负重系统）\nrubber banding（橡皮筋追赶机制）\noneshot protection（防秒杀保护）\nai director（AI 导演系统）\ninvisible tutorial（无形新手引导）\n\n4. pstack 插件与核心心法\n\n很多人光看前面那堆许愿词，以为对着 AI 喊两句“提速 100 倍”就能出奇迹，这其实完全搞反了。\n\n土豆姐在她的 7 层工程清单里讲得很明白，提示词和文字规则排在最底层。前面那些实证验证，还有类型、测试、形式化证明这些确定性约束，才是能把“许愿”兜住的真东西。\n\n她开源的 pstack 插件（GitHub: cursor/plugins/pstack），核心入口是 /poteto-mode，搭配 /reframe、/sharpen、/correct、/no-comments、/create-verification-skill 这些常用 Skill，用下来最核心的思路就四点：\n\n- 先把验证能力搭起来，给 Agent 装上手和眼，再去放大它的自主权。\n\n- 干活前先让它 restate in your own words 对齐理解。能写成 lint、单测和形式化检查的，尽量别只写在 AGENTS.md 里靠文字约束。\n\n- 平时用 /correct 把反复踩的坑沉淀成仓库级的硬约束，再挂个像 samwise 这样的园丁 bot 定期清理代码库。\n\n- 她管 pstack 叫“正在消失的插件（disappearing plugin）”，终极目标是等模型自己学会这些工程习惯后，插件越变越小，最后彻底不需要了。\n\n建议先收藏，回头调教 Agent 卡壳了翻出来对着抄，肯定用得上。",
+    "raw_text": {
+      "text": "完了！！土豆姐（@poteto）也逃不过被“蒸馏”的命运😭。\n\n整理出了她调教 AI Agent 的 43 个高频词、以及出圈的“许愿式编程”原话，还有 pstack 插件的核心心法全整理齐了。\n\n看这一篇就够，全是硬货。\n\n1. 工程、验证与催命黑话\n\nshift left（发现错误立刻把检查前移）\nempirical（必须实证验证，不能嘴上说 it works）\nempirically prove / boot and verify（实证跑通并启动验证）\nrestate in your own words（让 Agent 先用自己的话复述目标和问题）\nimplicit invariants（隐式不变量）\nimplicit state machines（隐式状态机）\nlint rule（Lint 规则）\ndeterministic checks（确定性检查）\nformal verification（形式化验证）\nproperty based testing（基于属性的测试）\nfuzzing（模糊测试）\ngardening（定期整理代码库，让它对 Agent 更友好、更省 Token）\nswarm it（集群并发上）\nmegacook（猛猛出活）\neffort max（算力拉满）\nmake no mistakes（零失误）\nmaximum entropy（最大熵）\n\n2. “许愿式编程”：\n\n她原话叫 your prompts should feel a little delusional（你的提示词应该带点妄想感），直接给模型甩极端目标：\n\nmake this 100x faster（把这玩意提速 100 倍）\n\ndelete half the codebase without breaking anything（删掉一半代码库，还不准搞坏任何功能）\n\nturn every bug we've ever fixed into a property test（把我们修过的每个 Bug 都变成属性测试）\n\nfind all implicit invariants, formally prove them or find counterexamples（找出所有隐式不变量，要么形式化证明，要么找出反例）\n\n只要你品味够好，甚至可以直接提结果要求，让模型自己想办法搞定：\n\nmake it really fast（把它搞得非常快）\n\nthis shit keeps breaking（这破玩意老是崩）\n\nneeds to support 1,000 concurrent players（必须扛住 1000 个玩家并发）\n\n3. 3A 游戏设计与数值策划黑话（专门用来“吼” Agent 拉满细节质感）\n\nfavor the shooter（优先判定开枪者）\nbullet magnetism（子弹吸附）\nhit confirmation（命中反馈）\nsound occlusion（声音遮挡）\naudio prioritization（音频优先级）\nsilhouette readability（剪影可读性）\nair strafing（空中加速）\nmomentum preservation（动量保持）\ninput buffering（输入缓冲）\nthe 40 second rule（40秒法则）\nvisual weenies（视觉锚点）\nsightlines（视线引导）\nweight transfer（重心转移）\ndrift forgiveness（漂移容错）\nactive ragdolls（动态布娃娃）\nsystemic interactions（系统性交互）\ndiegetic ui（沉浸式 UI）\naudio ducking（音频闪避）\nloot gradient（掉落梯度）\nvariable ratio rewards（变比率奖励）\npity timer（保底机制）\neconomy sink（经济回收池）\nencumbrance（负重系统）\nrubber banding（橡皮筋追赶机制）\noneshot protection（防秒杀保护）\nai director（AI 导演系统）\ninvisible tutorial（无形新手引导）\n\n4. pstack 插件与核心心法\n\n很多人光看前面那堆许愿词，以为对着 AI 喊两句“提速 100 倍”就能出奇迹，这其实完全搞反了。\n\n土豆姐在她的 7 层工程清单里讲得很明白，提示词和文字规则排在最底层。前面那些实证验证，还有类型、测试、形式化证明这些确定性约束，才是能把“许愿”兜住的真东西。\n\n她开源的 pstack 插件（GitHub: cursor/plugins/pstack），核心入口是 /poteto-mode，搭配 /reframe、/sharpen、/correct、/no-comments、/create-verification-skill 这些常用 Skill，用下来最核心的思路就四点：\n\n- 先把验证能力搭起来，给 Agent 装上手和眼，再去放大它的自主权。\n\n- 干活前先让它 restate in your own words 对齐理解。能写成 lint、单测和形式化检查的，尽量别只写在 AGENTS.md 里靠文字约束。\n\n- 平时用 /correct 把反复踩的坑沉淀成仓库级的硬约束，再挂个像 samwise 这样的园丁 bot 定期清理代码库。\n\n- 她管 pstack 叫“正在消失的插件（disappearing plugin）”，终极目标是等模型自己学会这些工程习惯后，插件越变越小，最后彻底不需要了。\n\n建议先收藏，回头调教 Agent 卡壳了翻出来对着抄，肯定用得上。",
+      "display_text_range": [
+        0,
+        2412
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            8,
+            15
+          ],
+          "original": "poteto",
+          "id": "2832427459"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "szw666888",
+      "url": "https://x.com/szw666888",
+      "id": "2110268113430159361",
+      "followers": 3529,
+      "following": 1877,
+      "likes": 5525,
+      "media_count": 84,
+      "statuses": 3380,
+      "name": "shane wei",
+      "description": "🤖Co-founder of Craftsail：https://craftsail.com/\n📕 Focus: AI Agents | AI Infra | RAG | AIGC",
+      "raw_description": {
+        "text": "🤖Co-founder of Craftsail：https://t.co/TRrWaE2ArM\n📕 Focus: AI Agents | AI Infra | RAG | AIGC",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              25,
+              48
+            ],
+            "original": "https://t.co/TRrWaE2ArM",
+            "replacement": "https://craftsail.com/",
+            "display": "craftsail.com"
+          }
+        ]
+      },
+      "location": "beijing",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2110268113430159361/1796095963",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2118612115187462144/x0Q_qyi6_200x200.jpg",
+      "joined": "Wed Oct 14 07:15:27 +0000 2026",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 19,
+    "reposts": 88,
+    "likes": 807,
+    "bookmarks": 1074,
+    "quotes": 4,
+    "embed_card": "tweet",
+    "created_at": "Mon Dec 28 01:18:25 +0000 2026",
+    "created_timestamp": 1798420705,
+    "views": 49871,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "zh",
+    "replying_to": null,
+    "media": {},
+    "quote": {
+      "type": "status",
+      "url": "https://x.com/vineerpasam/status/2137157569718468858",
+      "id": "2137157569718468858",
+      "text": "i've collected all the words @poteto (Lauren Tan) uses with her ai agents\n\nshift left\nempirical\nrestate in your own words\nimplicit invariants\nimplicit state machines\nlint rule\ndeterministic checks\nformal verification\nproperty based testing\nfuzzing\ngardening\nswarm it\nmaximum entropy\neffort max\nmegacook\nmake no mistakes\nfavor the shooter\nbullet magnetism\nhit confirmation\nsound occlusion\naudio prioritization\nsilhouette readability\nair strafing\nmomentum preservation\ninput buffering\nthe 40 second rule\nvisual weenies\nsightlines\nweight transfer\ndrift forgiveness\nactive ragdolls\nsystemic interactions\ndiegetic ui\naudio ducking\nloot gradient\nvariable ratio rewards\npity timer\neconomy sink\nencumbrance\nrubber banding\noneshot protection\nai director\ninvisible tutorial",
+      "raw_text": {
+        "text": "i've collected all the words @poteto (Lauren Tan) uses with her ai agents\n\nshift left\nempirical\nrestate in your own words\nimplicit invariants\nimplicit state machines\nlint rule\ndeterministic checks\nformal verification\nproperty based testing\nfuzzing\ngardening\nswarm it\nmaximum entropy\neffort max\nmegacook\nmake no mistakes\nfavor the shooter\nbullet magnetism\nhit confirmation\nsound occlusion\naudio prioritization\nsilhouette readability\nair strafing\nmomentum preservation\ninput buffering\nthe 40 second rule\nvisual weenies\nsightlines\nweight transfer\ndrift forgiveness\nactive ragdolls\nsystemic interactions\ndiegetic ui\naudio ducking\nloot gradient\nvariable ratio rewards\npity timer\neconomy sink\nencumbrance\nrubber banding\noneshot protection\nai director\ninvisible tutorial",
+        "display_text_range": [
+          0,
+          763
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              29,
+              36
+            ],
+            "original": "poteto",
+            "id": "2832427459"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "vineerpasam",
+        "url": "https://x.com/vineerpasam",
+        "id": "1898964956202385408",
+        "followers": 16190,
+        "following": 659,
+        "likes": 39912,
+        "media_count": 893,
+        "statuses": 24017,
+        "name": "Vineer",
+        "description": "Software engineer. Writing about AI agents, coding and tech \nhttp://layoffsandhires.com (10K+ users)",
+        "raw_description": {
+          "text": "Software engineer. Writing about AI agents, coding and tech \nhttps://t.co/Kk7skpj149 (10K+ users)",
+          "facets": [
+            {
+              "type": "url",
+              "indices": [
+                61,
+                84
+              ],
+              "original": "https://t.co/Kk7skpj149",
+              "replacement": "http://layoffsandhires.com",
+              "display": "layoffsandhires.com"
+            }
+          ]
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1898964956202385408/1763820281",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1994309162935926784/Me0Z-qor_200x200.jpg",
+        "joined": "Mon Mar 10 05:11:58 +0000 2025",
+        "protected": false,
+        "website": {
+          "url": "http://vineer.dev",
+          "display_url": "vineer.dev"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "type": "profile"
+      },
+      "replies": 91,
+      "reposts": 132,
+      "likes": 2084,
+      "bookmarks": 2678,
+      "quotes": 15,
+      "embed_card": "tweet",
+      "created_at": "Sun Dec 27 12:04:05 +0000 2026",
+      "created_timestamp": 1798373045,
+      "views": 139877,
+      "is_note_tweet": true,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "media": {},
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "thread": null,
+  "author": {
+    "screen_name": "szw666888",
+    "url": "https://x.com/szw666888",
+    "id": "2110268113430159361",
+    "followers": 3529,
+    "following": 1877,
+    "likes": 5525,
+    "media_count": 84,
+    "statuses": 3380,
+    "name": "shane wei",
+    "description": "🤖Co-founder of Craftsail：https://craftsail.com/\n📕 Focus: AI Agents | AI Infra | RAG | AIGC",
+    "raw_description": {
+      "text": "🤖Co-founder of Craftsail：https://t.co/TRrWaE2ArM\n📕 Focus: AI Agents | AI Infra | RAG | AIGC",
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            25,
+            48
+          ],
+          "original": "https://t.co/TRrWaE2ArM",
+          "replacement": "https://craftsail.com/",
+          "display": "craftsail.com"
+        }
+      ]
+    },
+    "location": "beijing",
+    "banner_url": "https://pbs.twimg.com/profile_banners/2110268113430159361/1796095963",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2118612115187462144/x0Q_qyi6_200x200.jpg",
+    "joined": "Wed Oct 14 07:15:27 +0000 2026",
+    "protected": false,
+    "website": null,
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "type": "profile"
+  },
+  "code": 200
+}

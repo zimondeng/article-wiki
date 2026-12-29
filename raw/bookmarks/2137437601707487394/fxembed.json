@@ -1,0 +1,221 @@
+{
+  "status": {
+    "type": "status",
+    "url": "https://x.com/dotey/status/2137437601707487394",
+    "id": "2137437601707487394",
+    "text": "Thariq 分享了一条提示词，说是最近喜欢用它来避免 slop。翻译过来是：\n> 做的过程中，把那些我没有在提示词里写明、需要你来决定的审美和设计取舍，随时记成一份清单。做完以后列给我，每一条都附上你考虑过的其他做法。\n\n这段提示词什么意思呢？\n\n我们平时写给 AI 的提示词，不可能面面俱到，通常就是一条简短的指令，比如“更好看一点”、“性能优化 100 倍”等等。\n\n当 AI 在执行这些指令的时候，它实际上要替你做很多决策，而且很多决策也不会跟你一个个确认（那样太烦人了），它会用自己觉得好的决策往下推进。\n\n但问题在于，如果所有决定都是 AI 做的，那么很可能就会导致 AI Slop，就是每一个决定都中规中矩，最终做出来的结果都差不多，比如有一阵网页都流行紫色的配色，或者写作文总爱写“不是……而是……”。\n\nThariq 的这段提示词，就是让 AI 在执行任务的时候，不要再悄悄做决定，要把做过的决定记下来，并且把考虑过的其他选项也列出来（图 1）。这样你看到哪个决定不合适，就可以挑一个别的选项让它改。\n\n他贴了一个例子(图 2），分三列：做了什么决定、考虑过哪些其他做法、为什么这么定。连光标用不闪烁的橙色，都单独列了一条。\n\n从原理上说，这段提示词的思路很像 CoT（思维链，Chain of Thought）。CoT 是让模型先把推理步骤写出来，再给答案，这段提示词是让 Agent 一边做一边把取舍记下来。\n\n因为要记，它做决策的时候就得多思考几种方案，而不是拍脑袋做决定。要是你不提，它很可能选了就选了，既不多想，也不会告诉你。至于它是不是真的这么做了，后面看测试结果。\n\n也有点类似于你让下面的员工干活的时候，要求他们记下来当初都是怎么决策的，每个决策的依据，以及当时还考虑过哪些其他的选项。\n\n---\n\n我用 Opus 5.6 测试了一下，先说结论：变好的是 AI 最后给你的报告，做出来的东西本身没有明显变好。\n\n那还值得用吗？还是有一点价值。列出来 AI 做的决策以后，你才知道有哪些地方可以改。\n\n比如我之前让 Agent 修一个文件列表，修完发现文件夹的图标太小，又让它从 22px 改成了 36px。这次我把代码退回去，用当时的原话重跑：\n\n没加提示词：4 次里有 3 次放大到了 28px，但没有一次说还可以选别的大小。\n\n加了提示词：4 次都放大到了 28px，其中 3 次在备选项里列出了 36px。\n\n也就是说，如果当时就有这份清单，我直接回一句“改成 36px”就可以了。\n\n它也不只是换了个写报告的格式。同一个任务，加了以后，思考用的 Token 平均多了 70%，动手前确实会多想一些。\n\n但有意思的是，提示词要求边做边记，我却没看到它中途记过，清单都是最后一次写出来的，所以列出来的备选项也不一定都考虑过。加了提示词的 8 次，一共列了 133 个备选项，去翻动手前的思考摘要，能找到的只有两成。\n\n有一次它列了“放大到 36px：比旁边的图标重”，可思考里只比较过 22px 和 28px，像极了当年大学上实验课时照着结论编实验数据。\n\n所以可以当成菜单来挑选，但不要当成它真的都比较过。\n\n另外成本也要高一些，4 个任务加和不加各跑了 8 次，平均费用 +36% / 耗时 +14% / 报告长度 +60%，次数不多，看个大概就好。\n\n 那这个提示词适合什么时候用么？\n\n1. 改 bug、发版这类对不对很容易判断的，不需要加。\n\n2. 界面、配图、新功能这类有很多种做法，你又在意最后选哪一种的，值得加上试试。\n\n当然清单列出来，你得去看看、去对比试试，不然就跟没加一样。",
+    "raw_text": {
+      "text": "Thariq 分享了一条提示词，说是最近喜欢用它来避免 slop。翻译过来是：\n> 做的过程中，把那些我没有在提示词里写明、需要你来决定的审美和设计取舍，随时记成一份清单。做完以后列给我，每一条都附上你考虑过的其他做法。\n\n这段提示词什么意思呢？\n\n我们平时写给 AI 的提示词，不可能面面俱到，通常就是一条简短的指令，比如“更好看一点”、“性能优化 100 倍”等等。\n\n当 AI 在执行这些指令的时候，它实际上要替你做很多决策，而且很多决策也不会跟你一个个确认（那样太烦人了），它会用自己觉得好的决策往下推进。\n\n但问题在于，如果所有决定都是 AI 做的，那么很可能就会导致 AI Slop，就是每一个决定都中规中矩，最终做出来的结果都差不多，比如有一阵网页都流行紫色的配色，或者写作文总爱写“不是……而是……”。\n\nThariq 的这段提示词，就是让 AI 在执行任务的时候，不要再悄悄做决定，要把做过的决定记下来，并且把考虑过的其他选项也列出来（图 1）。这样你看到哪个决定不合适，就可以挑一个别的选项让它改。\n\n他贴了一个例子(图 2），分三列：做了什么决定、考虑过哪些其他做法、为什么这么定。连光标用不闪烁的橙色，都单独列了一条。\n\n从原理上说，这段提示词的思路很像 CoT（思维链，Chain of Thought）。CoT 是让模型先把推理步骤写出来，再给答案，这段提示词是让 Agent 一边做一边把取舍记下来。\n\n因为要记，它做决策的时候就得多思考几种方案，而不是拍脑袋做决定。要是你不提，它很可能选了就选了，既不多想，也不会告诉你。至于它是不是真的这么做了，后面看测试结果。\n\n也有点类似于你让下面的员工干活的时候，要求他们记下来当初都是怎么决策的，每个决策的依据，以及当时还考虑过哪些其他的选项。\n\n---\n\n我用 Opus 5.6 测试了一下，先说结论：变好的是 AI 最后给你的报告，做出来的东西本身没有明显变好。\n\n那还值得用吗？还是有一点价值。列出来 AI 做的决策以后，你才知道有哪些地方可以改。\n\n比如我之前让 Agent 修一个文件列表，修完发现文件夹的图标太小，又让它从 22px 改成了 36px。这次我把代码退回去，用当时的原话重跑：\n\n没加提示词：4 次里有 3 次放大到了 28px，但没有一次说还可以选别的大小。\n\n加了提示词：4 次都放大到了 28px，其中 3 次在备选项里列出了 36px。\n\n也就是说，如果当时就有这份清单，我直接回一句“改成 36px”就可以了。\n\n它也不只是换了个写报告的格式。同一个任务，加了以后，思考用的 Token 平均多了 70%，动手前确实会多想一些。\n\n但有意思的是，提示词要求边做边记，我却没看到它中途记过，清单都是最后一次写出来的，所以列出来的备选项也不一定都考虑过。加了提示词的 8 次，一共列了 133 个备选项，去翻动手前的思考摘要，能找到的只有两成。\n\n有一次它列了“放大到 36px：比旁边的图标重”，可思考里只比较过 22px 和 28px，像极了当年大学上实验课时照着结论编实验数据。\n\n所以可以当成菜单来挑选，但不要当成它真的都比较过。\n\n另外成本也要高一些，4 个任务加和不加各跑了 8 次，平均费用 +36% / 耗时 +14% / 报告长度 +60%，次数不多，看个大概就好。\n\n 那这个提示词适合什么时候用么？\n\n1. 改 bug、发版这类对不对很容易判断的，不需要加。\n\n2. 界面、配图、新功能这类有很多种做法，你又在意最后选哪一种的，值得加上试试。\n\n当然清单列出来，你得去看看、去对比试试，不然就跟没加一样。",
+      "display_text_range": [
+        0,
+        1517
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            138,
+            161
+          ],
+          "id": "2137416448381181952",
+          "display": "pic.x.com/FJFM0zRFd6",
+          "original": "https://t.co/FJFM0zRFd6",
+          "replacement": "https://x.com/dotey/status/2137437601707487394/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            138,
+            161
+          ],
+          "id": "2137416535555616768",
+          "display": "pic.x.com/FJFM0zRFd6",
+          "original": "https://t.co/FJFM0zRFd6",
+          "replacement": "https://x.com/dotey/status/2137437601707487394/photo/2"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "dotey",
+      "url": "https://x.com/dotey",
+      "id": "3178231",
+      "followers": 280514,
+      "following": 1836,
+      "likes": 59568,
+      "media_count": 6268,
+      "statuses": 36282,
+      "name": "宝玉",
+      "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+      "raw_description": {
+        "text": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+        "facets": []
+      },
+      "location": "Chicago, IL",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/561086911561736192/6_g58vEs_200x200.jpeg",
+      "joined": "Mon Apr 02 03:42:14 +0000 2007",
+      "protected": false,
+      "website": {
+        "url": "https://baoyu.io",
+        "display_url": "baoyu.io"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 136,
+    "reposts": 64,
+    "likes": 380,
+    "bookmarks": 567,
+    "quotes": 17,
+    "embed_card": "summary_large_image",
+    "created_at": "Mon Dec 28 06:36:50 +0000 2026",
+    "created_timestamp": 1798439810,
+    "possibly_sensitive": false,
+    "views": 33122,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "zh",
+    "replying_to": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2137416448381181952",
+          "url": "https://pbs.twimg.com/media/Hamg727WYAA-Wqi.jpg?name=orig",
+          "width": 1520,
+          "height": 868
+        },
+        {
+          "type": "photo",
+          "id": "2137416535555616768",
+          "url": "https://pbs.twimg.com/media/HamhA7rWsAAyP5q.jpg?name=orig",
+          "width": 2072,
+          "height": 905
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2137416448381181952",
+          "url": "https://pbs.twimg.com/media/Hamg727WYAA-Wqi.jpg?name=orig",
+          "width": 1520,
+          "height": 868
+        },
+        {
+          "type": "photo",
+          "id": "2137416535555616768",
+          "url": "https://pbs.twimg.com/media/HamhA7rWsAAyP5q.jpg?name=orig",
+          "width": 2072,
+          "height": 905
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/2137437601707487394/Hamg727WYAA-Wqi/HamhA7rWsAAyP5q",
+          "webp": "https://mosaic.fxtwitter.com/webp/2137437601707487394/Hamg727WYAA-Wqi/HamhA7rWsAAyP5q"
+        }
+      }
+    },
+    "quote": {
+      "type": "status",
+      "url": "https://x.com/trq212/status/2136923689232855137",
+      "id": "2136923689232855137",
+      "text": "a prompt I've been liking to avoid slop:\n\nwhile implementing this, keep a running list of the taste and design decisions you run into that weren't in my prompt. Output them for me at the end, along with the other options you considered for each one.",
+      "raw_text": {
+        "text": "a prompt I've been liking to avoid slop:\n\nwhile implementing this, keep a running list of the taste and design decisions you run into that weren't in my prompt. Output them for me at the end, along with the other options you considered for each one.",
+        "display_text_range": [
+          0,
+          249
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "trq212",
+        "url": "https://x.com/trq212",
+        "id": "352806502",
+        "followers": 447202,
+        "following": 2112,
+        "likes": 90591,
+        "media_count": 566,
+        "statuses": 6848,
+        "name": "Thariq",
+        "description": "at your service @openai, formerly Claude Code @anthropicai",
+        "raw_description": {
+          "text": "at your service @openai, formerly Claude Code @anthropicai",
+          "facets": []
+        },
+        "location": "SF via Toronto",
+        "banner_url": "https://pbs.twimg.com/profile_banners/352806502/1777535100",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1976939058741039104/r3GgzqRh_200x200.jpg",
+        "joined": "Thu Aug 11 03:16:59 +0000 2011",
+        "protected": false,
+        "website": {
+          "url": "http://thariq.io",
+          "display_url": "thariq.io"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "type": "profile"
+      },
+      "replies": 464,
+      "reposts": 1031,
+      "likes": 23177,
+      "bookmarks": 32932,
+      "quotes": 331,
+      "embed_card": "tweet",
+      "created_at": "Sat Dec 26 20:34:44 +0000 2026",
+      "created_timestamp": 1798317284,
+      "views": 1588047,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "media": {},
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "thread": null,
+  "author": {
+    "screen_name": "dotey",
+    "url": "https://x.com/dotey",
+    "id": "3178231",
+    "followers": 280514,
+    "following": 1836,
+    "likes": 59568,
+    "media_count": 6268,
+    "statuses": 36282,
+    "name": "宝玉",
+    "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+    "raw_description": {
+      "text": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+      "facets": []
+    },
+    "location": "Chicago, IL",
+    "banner_url": "",
+    "avatar_url": "https://pbs.twimg.com/profile_images/561086911561736192/6_g58vEs_200x200.jpeg",
+    "joined": "Mon Apr 02 03:42:14 +0000 2007",
+    "protected": false,
+    "website": {
+      "url": "https://baoyu.io",
+      "display_url": "baoyu.io"
+    },
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "type": "profile"
+  },
+  "code": 200
+}

@@ -4,6 +4,12 @@
 
 ## 文章
 
+- 2026-12-29 · [Thariq 的防 slop 提示词：让 Agent 列出它替你做的取舍](articles/2137437601707487394.md)：宝玉解读并实测 Thariq 的提示词：让 Agent 把没写明的审美和设计决定列成清单并附备选项；报告更有用，成品本身没有明显变好。来自用户收藏。
+- 2026-12-29 · [Agent Reach：给 Codex、Claude Code 加上读取多个平台内容的能力](articles/2137473593403453531.md)：困困小鱼推荐开源项目 Agent Reach，让编程 Agent 读取 X、小红书、YouTube/B站、Reddit、GitHub 内容，并给出一段每天找选题的提示词。来自用户收藏。
+- 2026-12-29 · [小墨同学整理：Codex 与 Claude Code 的上下文压缩、记忆和缓存](articles/2137384740835709428.md)：小墨同学把「我喜欢秋天」的长文提炼成 5 块：两家的压缩路径、记忆与回查、缓存如何反过来决定工程设计。来自用户收藏。
+- 2026-12-29 · [poteto 的「如何搭建自己的 AI 软件工厂」整理](articles/2137194540750770412.md)：Yoe 整理 poteto 讲的多 Agent 软件工厂：从需求、拆任务到并行开发和自动验证。正文主要在 5 张图里，图片内容未转写。来自用户收藏。
+- 2026-12-29 · [poteto 和 AI Agent 说话时常用的词](articles/2137157569718468858.md)：Vineer 收集 poteto 指挥 Agent 时常用的词：工程验证类（shift left、formal verification 等）和大量游戏设计术语。来自用户收藏。
+- 2026-12-29 · [poteto 调教 Agent 的 43 个高频词、“许愿式编程”和 pstack 心法](articles/2137357470221943044.md)：shane wei 给 poteto 的高频词加了中文注释，并整理“许愿式编程”原话和 pstack 插件的四点思路。来自用户收藏。
 - 2026-12-28 · [智能体不再需要向量检索了：2026 年取代 RAG 的智能体检索栈](articles/wechat-MPgXRZuxlSn1a05ph8RKTg.md)：机器之魂编译的文章认为，编码智能体的默认检索已从向量 RAG 转向由智能体调用工具的即时检索，向量检索降为兜底。来自用户发来的链接。
 - 2026-12-28 · [Context Engineering：从拆解 Codex 与 Claude Code Compaction 讲起](articles/2137102686830899375.md)：长任务压缩会漏信息，摘要之外还要能查回原文。来自用户收藏。
 - 2026-12-28 · [Memvid：把 Agent 记忆做成一个可携带的文件](articles/2136739887546261758.md)：把数据和检索索引放进一个 `.mv2` 文件，不必单独部署向量数据库。来自用户收藏。

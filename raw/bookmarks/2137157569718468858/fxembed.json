@@ -1,0 +1,128 @@
+{
+  "status": {
+    "type": "status",
+    "url": "https://x.com/vineerpasam/status/2137157569718468858",
+    "id": "2137157569718468858",
+    "text": "i've collected all the words @poteto (Lauren Tan) uses with her ai agents\n\nshift left\nempirical\nrestate in your own words\nimplicit invariants\nimplicit state machines\nlint rule\ndeterministic checks\nformal verification\nproperty based testing\nfuzzing\ngardening\nswarm it\nmaximum entropy\neffort max\nmegacook\nmake no mistakes\nfavor the shooter\nbullet magnetism\nhit confirmation\nsound occlusion\naudio prioritization\nsilhouette readability\nair strafing\nmomentum preservation\ninput buffering\nthe 40 second rule\nvisual weenies\nsightlines\nweight transfer\ndrift forgiveness\nactive ragdolls\nsystemic interactions\ndiegetic ui\naudio ducking\nloot gradient\nvariable ratio rewards\npity timer\neconomy sink\nencumbrance\nrubber banding\noneshot protection\nai director\ninvisible tutorial",
+    "raw_text": {
+      "text": "i've collected all the words @poteto (Lauren Tan) uses with her ai agents\n\nshift left\nempirical\nrestate in your own words\nimplicit invariants\nimplicit state machines\nlint rule\ndeterministic checks\nformal verification\nproperty based testing\nfuzzing\ngardening\nswarm it\nmaximum entropy\neffort max\nmegacook\nmake no mistakes\nfavor the shooter\nbullet magnetism\nhit confirmation\nsound occlusion\naudio prioritization\nsilhouette readability\nair strafing\nmomentum preservation\ninput buffering\nthe 40 second rule\nvisual weenies\nsightlines\nweight transfer\ndrift forgiveness\nactive ragdolls\nsystemic interactions\ndiegetic ui\naudio ducking\nloot gradient\nvariable ratio rewards\npity timer\neconomy sink\nencumbrance\nrubber banding\noneshot protection\nai director\ninvisible tutorial",
+      "display_text_range": [
+        0,
+        763
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            29,
+            36
+          ],
+          "original": "poteto",
+          "id": "2832427459"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "vineerpasam",
+      "url": "https://x.com/vineerpasam",
+      "id": "1898964956202385408",
+      "followers": 16190,
+      "following": 659,
+      "likes": 39912,
+      "media_count": 893,
+      "statuses": 24017,
+      "name": "Vineer",
+      "description": "Software engineer. Writing about AI agents, coding and tech \nhttp://layoffsandhires.com (10K+ users)",
+      "raw_description": {
+        "text": "Software engineer. Writing about AI agents, coding and tech \nhttps://t.co/Kk7skpj149 (10K+ users)",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              61,
+              84
+            ],
+            "original": "https://t.co/Kk7skpj149",
+            "replacement": "http://layoffsandhires.com",
+            "display": "layoffsandhires.com"
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1898964956202385408/1763820281",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1994309162935926784/Me0Z-qor_200x200.jpg",
+      "joined": "Mon Mar 10 05:11:58 +0000 2025",
+      "protected": false,
+      "website": {
+        "url": "http://vineer.dev",
+        "display_url": "vineer.dev"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 91,
+    "reposts": 132,
+    "likes": 2084,
+    "bookmarks": 2678,
+    "quotes": 15,
+    "embed_card": "tweet",
+    "created_at": "Sun Dec 27 12:04:05 +0000 2026",
+    "created_timestamp": 1798373045,
+    "views": 139877,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "media": {},
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "thread": null,
+  "author": {
+    "screen_name": "vineerpasam",
+    "url": "https://x.com/vineerpasam",
+    "id": "1898964956202385408",
+    "followers": 16190,
+    "following": 659,
+    "likes": 39912,
+    "media_count": 893,
+    "statuses": 24017,
+    "name": "Vineer",
+    "description": "Software engineer. Writing about AI agents, coding and tech \nhttp://layoffsandhires.com (10K+ users)",
+    "raw_description": {
+      "text": "Software engineer. Writing about AI agents, coding and tech \nhttps://t.co/Kk7skpj149 (10K+ users)",
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            61,
+            84
+          ],
+          "original": "https://t.co/Kk7skpj149",
+          "replacement": "http://layoffsandhires.com",
+          "display": "layoffsandhires.com"
+        }
+      ]
+    },
+    "location": "",
+    "banner_url": "https://pbs.twimg.com/profile_banners/1898964956202385408/1763820281",
+    "avatar_url": "https://pbs.twimg.com/profile_images/1994309162935926784/Me0Z-qor_200x200.jpg",
+    "joined": "Mon Mar 10 05:11:58 +0000 2025",
+    "protected": false,
+    "website": {
+      "url": "http://vineer.dev",
+      "display_url": "vineer.dev"
+    },
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "type": "profile"
+  },
+  "code": 200
+}
