@@ -5,7 +5,7 @@
 ## 文章
 
 - 2026-12-30 · [别只对 Muse 许愿：用 8 个开源 UI 动效库给参考](articles/2137835717661458726.md)：Diko 列出 8 个开源 UI 动效库，建议把参考交给 Muse，而不是只提模糊的审美要求。来自用户收藏。
-- 2026-12-30 · [企业级 AI 智能中台：六个技术栈怎么落地](articles/2137800030161666394.md)：老Z 用 8 张图拆 LangGraph、Milvus、MCP、AgentScope、A2A 和 Ontology 如何组成可上生产的企业 AI 中台。来自用户收藏。
+- 2026-12-30 · [企业级 AI 智能中台：六个技术栈怎么落地](articles/2137800030161666394.md)：老Z 用 8 张图拆 LangGraph、Milvus、MCP、AgentScope、A2A 和 Ontology 如何组成可上生产的企业 AI 中台。来自用户收藏和用户发来的链接。
 - 2026-12-30 · [Yoe 整理：poteto 的 10 场公开演讲、播客与访谈](articles/2135586195921084770.md)：Yoe 把 poteto 的 10 场公开内容整理成长图，主题包括 AI 编程、pstack 和多 Agent 协作。来自用户收藏。
 - 2026-12-30 · [Yooee 转发：poteto 的 10 场演讲整理](articles/2135707306872762479.md)：Yooee 推荐 Yoe 整理的 poteto 演讲合集。来自用户收藏。
 - 2026-12-29 · [AI 10X acceleration in 2027](articles/2133665154470683001.md)：Elad Gil 预测 2027 年 AI 继续加速，而大众的理解和实际普及仍然落后，企业将围绕多 Agent 协作重组。来自用户发来的链接。
