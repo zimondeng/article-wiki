@@ -204,9 +204,13 @@
     "2137384740835709428",
     "2137194540750770412",
     "2137157569718468858",
-    "2137357470221943044"
+    "2137357470221943044",
+    "2137835717661458726",
+    "2137800030161666394",
+    "2135586195921084770",
+    "2135707306872762479"
   ],
-  "updated_at": "2026-12-29T08:00:00+08:00",
-  "note": "First daily-briefing bookmark pass. All bookmark ids readable on 2026-12-28 were recorded. Only recent relevant items were considered for the briefing.",
-  "source_count": 199
+  "updated_at": "2026-12-30T08:00:00+08:00",
+  "note": "Daily briefing bookmark pass on 2026-12-30. Merged ids readable this morning. Added: 2137835717661458726, 2137800030161666394, 2135586195921084770, 2135707306872762479",
+  "source_count": 99
 }
