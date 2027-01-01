@@ -4,6 +4,7 @@
 
 ## 文章
 
+- 2027-01-01 · [your prompts should feel a little delusional](articles/2126754224843473374.md)：lauren 举例说明给 AI 的提示词可以提出大胆的软件开发目标，例如提速 100 倍、删除一半代码。来自用户发来的链接。
 - 2027-01-01 · [五一同学：用 Google 的 Gemini 4 智能体指南降低 Antigravity 的 Token 开销](articles/2138591999951299015.md)：五一同学推荐一份 Gemini 4 智能体指南，Neon 规划验收、Hydrogen 执行、Carbon 处理复杂任务，并附上让 Antigravity 直接改配置以节省 Token 的提示词。来自用户收藏。
 - 2027-01-01 · [从零看懂 RAG：向量库是怎么存储和查询的？](articles/2138600870866719146.md)：纳米AI 从切块、Embedding、落盘和相似度查询讲向量库怎么存、怎么查，并说明工业级检索常把向量检索和关键词检索一起用。来自用户收藏。
 - 2027-01-01 · [lauren（poteto）：一条正在试用的提示词](articles/2138460115108057535.md)：poteto 分享一条正在试用的提示词，追问模型是否对自己的建议有足够确信。来自用户收藏。
