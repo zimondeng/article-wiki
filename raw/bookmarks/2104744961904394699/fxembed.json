@@ -1,0 +1,96 @@
+{
+  "status": {
+    "type": "status",
+    "url": "https://x.com/poteto/status/2104744961904394699",
+    "id": "2104744961904394699",
+    "text": "this has become one of my most used prompts recently:\n\n> restate in your own words what you think my goals are and what the problem i'm trying to solve is",
+    "raw_text": {
+      "text": "this has become one of my most used prompts recently:\n\n&gt; restate in your own words what you think my goals are and what the problem i'm trying to solve is",
+      "display_text_range": [
+        0,
+        157
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "poteto",
+      "url": "https://x.com/poteto",
+      "id": "2832427459",
+      "followers": 617577,
+      "following": 911,
+      "likes": 21405,
+      "media_count": 573,
+      "statuses": 8806,
+      "name": "lauren",
+      "description": "Grok @Bot Super Overlord at @SpaceXSI",
+      "raw_description": {
+        "text": "Grok @Bot Super Overlord at @SpaceXSI",
+        "facets": []
+      },
+      "location": "OC",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2832427459/1760377968",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2093473719830315008/oo09g1Ov_200x200.jpg",
+      "joined": "Fri Sep 26 01:06:36 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "https://x.ai/bot/plugin/9717366",
+        "display_url": "x.ai/bot/plugin/971…"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 346,
+    "reposts": 614,
+    "likes": 13684,
+    "bookmarks": 12011,
+    "quotes": 144,
+    "embed_card": "tweet",
+    "created_at": "Tue Sep 29 01:27:57 +0000 2026",
+    "created_timestamp": 1790645277,
+    "views": 889474,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "media": {},
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "thread": null,
+  "author": {
+    "screen_name": "poteto",
+    "url": "https://x.com/poteto",
+    "id": "2832427459",
+    "followers": 617577,
+    "following": 911,
+    "likes": 21405,
+    "media_count": 573,
+    "statuses": 8806,
+    "name": "lauren",
+    "description": "Grok @Bot Super Overlord at @SpaceXSI",
+    "raw_description": {
+      "text": "Grok @Bot Super Overlord at @SpaceXSI",
+      "facets": []
+    },
+    "location": "OC",
+    "banner_url": "https://pbs.twimg.com/profile_banners/2832427459/1760377968",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2093473719830315008/oo09g1Ov_200x200.jpg",
+    "joined": "Fri Sep 26 01:06:36 +0000 2014",
+    "protected": false,
+    "website": {
+      "url": "https://x.ai/bot/plugin/9717366",
+      "display_url": "x.ai/bot/plugin/971…"
+    },
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "type": "profile"
+  },
+  "code": 200
+}

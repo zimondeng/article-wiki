@@ -1,0 +1,279 @@
+{
+  "status": {
+    "type": "status",
+    "url": "https://x.com/CodeYuSheng/status/2138909214567497856",
+    "id": "2138909214567497856",
+    "text": "所有音乐APP的会员可以取消了。。。\n\n我现在已经把 LenoMusic 安装到我自己iPhone上了\n\n以后所有的音乐、全网的音乐免费听。\n\n全程Codex自己搞的，连数据线都没插。\n\n安装提示词我放评论区了，有Mac和iPhone的直接复制给Codex就行。",
+    "raw_text": {
+      "text": "所有音乐APP的会员可以取消了。。。\n\n我现在已经把 LenoMusic 安装到我自己iPhone上了\n\n以后所有的音乐、全网的音乐免费听。\n\n全程Codex自己搞的，连数据线都没插。\n\n安装提示词我放评论区了，有Mac和iPhone的直接复制给Codex就行。 https://t.co/rTZOjsFIwH",
+      "display_text_range": [
+        0,
+        131
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            132,
+            155
+          ],
+          "id": "2138908480937541632",
+          "display": "pic.x.com/rTZOjsFIwH",
+          "original": "https://t.co/rTZOjsFIwH",
+          "replacement": "https://x.com/CodeYuSheng/status/2138909214567497856/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            132,
+            155
+          ],
+          "id": "2138908516106883072",
+          "display": "pic.x.com/rTZOjsFIwH",
+          "original": "https://t.co/rTZOjsFIwH",
+          "replacement": "https://x.com/CodeYuSheng/status/2138909214567497856/photo/2"
+        },
+        {
+          "type": "media",
+          "indices": [
+            132,
+            155
+          ],
+          "id": "2138908536134602752",
+          "display": "pic.x.com/rTZOjsFIwH",
+          "original": "https://t.co/rTZOjsFIwH",
+          "replacement": "https://x.com/CodeYuSheng/status/2138909214567497856/photo/3"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "CodeYuSheng",
+      "url": "https://x.com/CodeYuSheng",
+      "id": "1139802165864804352",
+      "followers": 6339,
+      "following": 2909,
+      "likes": 14561,
+      "media_count": 1346,
+      "statuses": 19314,
+      "name": "代码余生",
+      "description": "程序员/产品经理，记录 AI 工具、编程实践、普通人的转型观察。\n\n联系方式：ldkutry",
+      "raw_description": {
+        "text": "程序员/产品经理，记录 AI 工具、编程实践、普通人的转型观察。\n\n联系方式：ldkutry",
+        "facets": []
+      },
+      "location": "Zhejiang",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1139802165864804352/1738824468",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2091202543116562433/I_9jtZHC_200x200.jpg",
+      "joined": "Sat Jun 15 07:49:47 +0000 2019",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 99,
+    "reposts": 287,
+    "likes": 1830,
+    "bookmarks": 2210,
+    "quotes": 1,
+    "embed_card": "summary_large_image",
+    "created_at": "Fri Jan 01 08:04:30 +0000 2027",
+    "created_timestamp": 1798790670,
+    "possibly_sensitive": false,
+    "views": 360812,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "zh",
+    "replying_to": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2138908480937541632",
+          "url": "https://pbs.twimg.com/media/Ha7t7lVaQAAWKwy.jpg?name=orig",
+          "width": 1170,
+          "height": 2532
+        },
+        {
+          "type": "photo",
+          "id": "2138908516106883072",
+          "url": "https://pbs.twimg.com/media/Ha7t9oWb0AAlhlV.jpg?name=orig",
+          "width": 1170,
+          "height": 2532
+        },
+        {
+          "type": "photo",
+          "id": "2138908536134602752",
+          "url": "https://pbs.twimg.com/media/Ha7t-y9akAAjRHU.jpg?name=orig",
+          "width": 1170,
+          "height": 2532
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2138908480937541632",
+          "url": "https://pbs.twimg.com/media/Ha7t7lVaQAAWKwy.jpg?name=orig",
+          "width": 1170,
+          "height": 2532
+        },
+        {
+          "type": "photo",
+          "id": "2138908516106883072",
+          "url": "https://pbs.twimg.com/media/Ha7t9oWb0AAlhlV.jpg?name=orig",
+          "width": 1170,
+          "height": 2532
+        },
+        {
+          "type": "photo",
+          "id": "2138908536134602752",
+          "url": "https://pbs.twimg.com/media/Ha7t-y9akAAjRHU.jpg?name=orig",
+          "width": 1170,
+          "height": 2532
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/2138909214567497856/Ha7t7lVaQAAWKwy/Ha7t9oWb0AAlhlV/Ha7t-y9akAAjRHU",
+          "webp": "https://mosaic.fxtwitter.com/webp/2138909214567497856/Ha7t7lVaQAAWKwy/Ha7t9oWb0AAlhlV/Ha7t-y9akAAjRHU"
+        }
+      }
+    },
+    "quote": {
+      "type": "status",
+      "url": "https://x.com/CodeYuSheng/status/2138545272666071405",
+      "id": "2138545272666071405",
+      "text": "刚试了下 LenoMusic，真的太牛逼了 😂\n\n这么好用的东西怎么现在才知道……\n\n搜一次歌名，QQ 音乐、网易云、酷狗、酷我几个平台的结果全出来了，直接就能听，还能下载无损和歌词。\n\n不用注册，不用登录，关键这软件居然还是免费的！\n\n连 Mac 版都有。\n\n喜欢听歌的朋友真可以去试试，反正我是准备留在电脑里了。\n\nhttps://github.com/cheng8214/LenoMusic",
+      "raw_text": {
+        "text": "刚试了下 LenoMusic，真的太牛逼了 😂\n\n这么好用的东西怎么现在才知道……\n\n搜一次歌名，QQ 音乐、网易云、酷狗、酷我几个平台的结果全出来了，直接就能听，还能下载无损和歌词。\n\n不用注册，不用登录，关键这软件居然还是免费的！\n\n连 Mac 版都有。\n\n喜欢听歌的朋友真可以去试试，反正我是准备留在电脑里了。\n\nhttps://t.co/LcYWZ9bIa2",
+        "display_text_range": [
+          0,
+          184
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              130,
+              153
+            ],
+            "id": "2138545266122977280",
+            "display": "pic.x.com/hYqFSRVAwV",
+            "original": "https://t.co/hYqFSRVAwV",
+            "replacement": "https://x.com/CodeYuSheng/status/2138545272666071405/photo/1"
+          },
+          {
+            "type": "url",
+            "indices": [
+              160,
+              183
+            ],
+            "original": "https://t.co/LcYWZ9bIa2",
+            "replacement": "https://github.com/cheng8214/LenoMusic",
+            "display": "github.com/cheng8214/Leno…"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "CodeYuSheng",
+        "url": "https://x.com/CodeYuSheng",
+        "id": "1139802165864804352",
+        "followers": 6339,
+        "following": 2909,
+        "likes": 14561,
+        "media_count": 1346,
+        "statuses": 19314,
+        "name": "代码余生",
+        "description": "程序员/产品经理，记录 AI 工具、编程实践、普通人的转型观察。\n\n联系方式：ldkutry",
+        "raw_description": {
+          "text": "程序员/产品经理，记录 AI 工具、编程实践、普通人的转型观察。\n\n联系方式：ldkutry",
+          "facets": []
+        },
+        "location": "Zhejiang",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1139802165864804352/1738824468",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2091202543116562433/I_9jtZHC_200x200.jpg",
+        "joined": "Sat Jun 15 07:49:47 +0000 2019",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "type": "profile"
+      },
+      "replies": 71,
+      "reposts": 241,
+      "likes": 1297,
+      "bookmarks": 1972,
+      "quotes": 6,
+      "embed_card": "summary_large_image",
+      "created_at": "Thu Dec 31 07:58:19 +0000 2026",
+      "created_timestamp": 1798703899,
+      "possibly_sensitive": false,
+      "views": 446345,
+      "is_note_tweet": true,
+      "community_note": null,
+      "lang": "zh",
+      "replying_to": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2138545266122977280",
+            "url": "https://pbs.twimg.com/media/Ha2jlstacAAUrp7.jpg?name=orig",
+            "width": 1200,
+            "height": 766
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2138545266122977280",
+            "url": "https://pbs.twimg.com/media/Ha2jlstacAAUrp7.jpg?name=orig",
+            "width": 1200,
+            "height": 766
+          }
+        ]
+      },
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "thread": null,
+  "author": {
+    "screen_name": "CodeYuSheng",
+    "url": "https://x.com/CodeYuSheng",
+    "id": "1139802165864804352",
+    "followers": 6339,
+    "following": 2909,
+    "likes": 14561,
+    "media_count": 1346,
+    "statuses": 19314,
+    "name": "代码余生",
+    "description": "程序员/产品经理，记录 AI 工具、编程实践、普通人的转型观察。\n\n联系方式：ldkutry",
+    "raw_description": {
+      "text": "程序员/产品经理，记录 AI 工具、编程实践、普通人的转型观察。\n\n联系方式：ldkutry",
+      "facets": []
+    },
+    "location": "Zhejiang",
+    "banner_url": "https://pbs.twimg.com/profile_banners/1139802165864804352/1738824468",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2091202543116562433/I_9jtZHC_200x200.jpg",
+    "joined": "Sat Jun 15 07:49:47 +0000 2019",
+    "protected": false,
+    "website": null,
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "type": "profile"
+  },
+  "code": 200
+}

@@ -1,0 +1,350 @@
+{
+  "status": {
+    "type": "status",
+    "url": "https://x.com/xiaomovps/status/2138805154237346226",
+    "id": "2138805154237346226",
+    "text": "Pi 联创年终长文：靠工程化约束 AI，和土豆姐不谋而合🔥\n\n看完 Pi 联创 Armin 发的年终长文 Endings and Beginnings，发现里面的判断和土豆姐不谋而合\n\n土豆姐也说了，后面就是要靠工程化去约束 AI，尽可能减少提示词，很多时候靠提示词、Skill 或者 AGENTS.md，都没有办法很好地控制它\n\n真正让效率变低的其实是低效的构建和验证系统，有一套高效的标准和执行逻辑才是真的，Armin 同样指出瓶颈已从人变成验证速度，大家都在往云端沙盒搬，想把验证从分钟压到毫秒\n\n文里还有 3 个点特别有意思：\n\n1、Blood 语言两个月写出 150 万行代码\n\n它只用了两个月就写出 150 万行，最主要的是它还真的可以运行，不是简单的 AI slop\n\n2、语言和文档不再主要给人看\n\n他发现自己正在跳过越来越多传统工程步骤，连人读编程语言这件事都慢慢变得稀有，毕竟 AI 生成代码数量越来越多，已经远远超过人类注意力了，新工具干脆按 Agent 效率优化\n\n3、开源社区的割裂\n\n业内不再争论 AI 行不行，像 Rust 这种靠人工 Review 和 RFC 共识运转的社区卡在两难里，不少老派开发者宁愿退场也不用，Armin 也提醒现在门槛还偏向掏得起 200 刀月费的少数人，往后还得靠开源模型打下来\n\n原文地址：https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+    "raw_text": {
+      "text": "Pi 联创年终长文：靠工程化约束 AI，和土豆姐不谋而合🔥\n\n看完 Pi 联创 Armin 发的年终长文 Endings and Beginnings，发现里面的判断和土豆姐不谋而合\n\n土豆姐也说了，后面就是要靠工程化去约束 AI，尽可能减少提示词，很多时候靠提示词、Skill 或者 AGENTS.md，都没有办法很好地控制它\n\n真正让效率变低的其实是低效的构建和验证系统，有一套高效的标准和执行逻辑才是真的，Armin 同样指出瓶颈已从人变成验证速度，大家都在往云端沙盒搬，想把验证从分钟压到毫秒\n\n文里还有 3 个点特别有意思：\n\n1、Blood 语言两个月写出 150 万行代码\n\n它只用了两个月就写出 150 万行，最主要的是它还真的可以运行，不是简单的 AI slop\n\n2、语言和文档不再主要给人看\n\n他发现自己正在跳过越来越多传统工程步骤，连人读编程语言这件事都慢慢变得稀有，毕竟 AI 生成代码数量越来越多，已经远远超过人类注意力了，新工具干脆按 Agent 效率优化\n\n3、开源社区的割裂\n\n业内不再争论 AI 行不行，像 Rust 这种靠人工 Review 和 RFC 共识运转的社区卡在两难里，不少老派开发者宁愿退场也不用，Armin 也提醒现在门槛还偏向掏得起 200 刀月费的少数人，往后还得靠开源模型打下来\n\n原文地址：https://t.co/ayC6xhfwcY",
+      "display_text_range": [
+        0,
+        599
+      ],
+      "facets": [
+        {
+          "type": "bold",
+          "indices": [
+            41,
+            46
+          ]
+        },
+        {
+          "type": "bold",
+          "indices": [
+            54,
+            76
+          ]
+        },
+        {
+          "type": "media",
+          "indices": [
+            165,
+            188
+          ],
+          "id": "2138657738452504576",
+          "display": "pic.x.com/kq1qXRKPCC",
+          "original": "https://t.co/kq1qXRKPCC",
+          "replacement": "https://x.com/xiaomovps/status/2138805154237346226/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            165,
+            188
+          ],
+          "id": "2138657738494447616",
+          "display": "pic.x.com/kq1qXRKPCC",
+          "original": "https://t.co/kq1qXRKPCC",
+          "replacement": "https://x.com/xiaomovps/status/2138805154237346226/photo/2"
+        },
+        {
+          "type": "bold",
+          "indices": [
+            270,
+            294
+          ]
+        },
+        {
+          "type": "bold",
+          "indices": [
+            343,
+            357
+          ]
+        },
+        {
+          "type": "bold",
+          "indices": [
+            446,
+            455
+          ]
+        },
+        {
+          "type": "url",
+          "indices": [
+            575,
+            598
+          ],
+          "original": "https://t.co/ayC6xhfwcY",
+          "replacement": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+          "display": "lucumr.pocoo.org/2026/12/27/end…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "xiaomovps",
+      "url": "https://x.com/xiaomovps",
+      "id": "1572253121547735040",
+      "followers": 21400,
+      "following": 402,
+      "likes": 7818,
+      "media_count": 1733,
+      "statuses": 10504,
+      "name": "小墨同学",
+      "description": "🔧 AI 硬件 + Agent 实操｜ESP32 / Pi / Grok Bot\n📘 Pi 蓝皮书作者 · 分享小白能照着做的硬件项目\n🎬 新模型 · AI 视频 · AI 产品，真用过才写\n合作 wx：xiaomoboys · 邮箱：xiaomovps@gmail.com",
+      "raw_description": {
+        "text": "🔧 AI 硬件 + Agent 实操｜ESP32 / Pi / Grok Bot\n📘 Pi 蓝皮书作者 · 分享小白能照着做的硬件项目\n🎬 新模型 · AI 视频 · AI 产品，真用过才写\n合作 wx：xiaomoboys · 邮箱：xiaomovps@gmail.com",
+        "facets": []
+      },
+      "location": "Osaka-shi Kita-ku, Osaka",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1572253121547735040/1788277477",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2006310479975858176/PWGiJqg9_200x200.jpg",
+      "joined": "Tue Sep 20 15:56:03 +0000 2022",
+      "protected": false,
+      "website": {
+        "url": "https://www.xiaomovps.com/",
+        "display_url": "xiaomovps.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 23,
+    "reposts": 15,
+    "likes": 165,
+    "bookmarks": 201,
+    "quotes": 2,
+    "embed_card": "summary_large_image",
+    "created_at": "Fri Jan 01 01:11:00 +0000 2027",
+    "created_timestamp": 1798765860,
+    "possibly_sensitive": false,
+    "views": 14800,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "zh",
+    "replying_to": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2138657738452504576",
+          "url": "https://pbs.twimg.com/media/Ha4J4cyaEAApWfa.jpg?name=orig",
+          "width": 3432,
+          "height": 1736
+        },
+        {
+          "type": "photo",
+          "id": "2138657738494447616",
+          "url": "https://pbs.twimg.com/media/Ha4J4c8aEAARLvT.jpg?name=orig",
+          "width": 3432,
+          "height": 1736
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2138657738452504576",
+          "url": "https://pbs.twimg.com/media/Ha4J4cyaEAApWfa.jpg?name=orig",
+          "width": 3432,
+          "height": 1736
+        },
+        {
+          "type": "photo",
+          "id": "2138657738494447616",
+          "url": "https://pbs.twimg.com/media/Ha4J4c8aEAARLvT.jpg?name=orig",
+          "width": 3432,
+          "height": 1736
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/2138805154237346226/Ha4J4cyaEAApWfa/Ha4J4c8aEAARLvT",
+          "webp": "https://mosaic.fxtwitter.com/webp/2138805154237346226/Ha4J4cyaEAApWfa/Ha4J4c8aEAARLvT"
+        }
+      }
+    },
+    "quote": {
+      "type": "status",
+      "url": "https://x.com/xiaomovps/status/2132776428542546197",
+      "id": "2132776428542546197",
+      "text": "Pi 联创刚发了一篇挺狠的文章：编程语言，已经开始不写给人看了\n\n昨天刚聊过 Armin Ronacher 拿 Pi 调路由器，他 12 月 13 号又发了篇《A Language For Nobody》，把最近 AI 写代码圈子里最暗流涌动的 4 个变化摊开了\n\n1、Anthropic 没人懂 Rust，靠 Agent 把核心 API 迁完了\n\nAnthropic 工程师 Kately Lesse 透露，他们几乎全自动把 Python 写的 API 服务和 Messages API 改成了 Rust，跳过了以前偏爱的 Go，理由很简单，Rust 的类型系统和借用检查器能帮 Agent 在运行前拦住大部分低级错误\n\n2、Rust 编译太慢，Agent 自己把编译器卷快了 2 倍\n\n高并发 Agent 天天狂编 Rust，编译速度和硬盘占用立刻成了瓶颈，社区冒出一堆魔改分支，Astral 做的实验分支 Ohm 让 Agent 对着指标猛优化，编译提速超过 2 倍，硬盘少占一半，上游人工维护根本追不上\n\n3、12 小时造一门新语言，已经开始替换日常工具\n\nAnomaly 的 Kit Langton 上个月放出新语言 Blood，代码存 SQLite、去掉 unsafe，初版不到 12 小时搭出来，现在滚到 3.5 万次提交，已经用来重写 fd、du、jq 和 awk，只要有老工具和完整测试集当参照，Agent 就能照着把性能一路拉高，Astral 也让 Codex 用 Rust 复刻了 CPython 字节码编译器，前 10,000 个 PyPI 包输出完全一致\n\n4、GPT-6.3 代码让人类反胃，却拿了榜单第一\n\nArmin 直接吐槽 GPT-6.3 Astra 的代码对人类读者极不友好，不过它在 SlopCodeBench 排第一，这算不上训练翻车，模型本来就在按 Token 效率和 Agent 消费习惯吐代码，人类好不好读已经排在后面了\n\n顺带看一眼社区的站队，Zig 禁止 LLM 提交 PR，大客户 Bun 转头迁去了 Rust，以后选技术栈和写项目，单靠代码写得漂不漂亮撑不住，把强类型约束和自动化测试集搭严实才是真正值钱的资产\n\n原文链接：\nhttps://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "raw_text": {
+        "text": "Pi 联创刚发了一篇挺狠的文章：编程语言，已经开始不写给人看了\n\n昨天刚聊过 Armin Ronacher 拿 Pi 调路由器，他 12 月 13 号又发了篇《A Language For Nobody》，把最近 AI 写代码圈子里最暗流涌动的 4 个变化摊开了\n\n1、Anthropic 没人懂 Rust，靠 Agent 把核心 API 迁完了\n\nAnthropic 工程师 Kately Lesse 透露，他们几乎全自动把 Python 写的 API 服务和 Messages API 改成了 Rust，跳过了以前偏爱的 Go，理由很简单，Rust 的类型系统和借用检查器能帮 Agent 在运行前拦住大部分低级错误\n\n2、Rust 编译太慢，Agent 自己把编译器卷快了 2 倍\n\n高并发 Agent 天天狂编 Rust，编译速度和硬盘占用立刻成了瓶颈，社区冒出一堆魔改分支，Astral 做的实验分支 Ohm 让 Agent 对着指标猛优化，编译提速超过 2 倍，硬盘少占一半，上游人工维护根本追不上\n\n3、12 小时造一门新语言，已经开始替换日常工具\n\nAnomaly 的 Kit Langton 上个月放出新语言 Blood，代码存 SQLite、去掉 unsafe，初版不到 12 小时搭出来，现在滚到 3.5 万次提交，已经用来重写 fd、du、jq 和 awk，只要有老工具和完整测试集当参照，Agent 就能照着把性能一路拉高，Astral 也让 Codex 用 Rust 复刻了 CPython 字节码编译器，前 10,000 个 PyPI 包输出完全一致\n\n4、GPT-6.3 代码让人类反胃，却拿了榜单第一\n\nArmin 直接吐槽 GPT-6.3 Astra 的代码对人类读者极不友好，不过它在 SlopCodeBench 排第一，这算不上训练翻车，模型本来就在按 Token 效率和 Agent 消费习惯吐代码，人类好不好读已经排在后面了\n\n顺带看一眼社区的站队，Zig 禁止 LLM 提交 PR，大客户 Bun 转头迁去了 Rust，以后选技术栈和写项目，单靠代码写得漂不漂亮撑不住，把强类型约束和自动化测试集搭严实才是真正值钱的资产\n\n原文链接：\nhttps://t.co/5MiDCUbKBG",
+        "display_text_range": [
+          0,
+          964
+        ],
+        "facets": [
+          {
+            "type": "bold",
+            "indices": [
+              39,
+              53
+            ]
+          },
+          {
+            "type": "bold",
+            "indices": [
+              80,
+              101
+            ]
+          },
+          {
+            "type": "bold",
+            "indices": [
+              133,
+              173
+            ]
+          },
+          {
+            "type": "media",
+            "indices": [
+              196,
+              219
+            ],
+            "id": "2132774782508888064",
+            "display": "pic.x.com/ES4BmQmilI",
+            "original": "https://t.co/ES4BmQmilI",
+            "replacement": "https://x.com/xiaomovps/status/2132776428542546197/photo/1"
+          },
+          {
+            "type": "bold",
+            "indices": [
+              312,
+              343
+            ]
+          },
+          {
+            "type": "bold",
+            "indices": [
+              457,
+              481
+            ]
+          },
+          {
+            "type": "bold",
+            "indices": [
+              692,
+              717
+            ]
+          },
+          {
+            "type": "url",
+            "indices": [
+              941,
+              964
+            ],
+            "original": "https://t.co/5MiDCUbKBG",
+            "replacement": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+            "display": "lucumr.pocoo.org/2026/12/13/a-l…"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "xiaomovps",
+        "url": "https://x.com/xiaomovps",
+        "id": "1572253121547735040",
+        "followers": 21400,
+        "following": 402,
+        "likes": 7818,
+        "media_count": 1733,
+        "statuses": 10504,
+        "name": "小墨同学",
+        "description": "🔧 AI 硬件 + Agent 实操｜ESP32 / Pi / Grok Bot\n📘 Pi 蓝皮书作者 · 分享小白能照着做的硬件项目\n🎬 新模型 · AI 视频 · AI 产品，真用过才写\n合作 wx：xiaomoboys · 邮箱：xiaomovps@gmail.com",
+        "raw_description": {
+          "text": "🔧 AI 硬件 + Agent 实操｜ESP32 / Pi / Grok Bot\n📘 Pi 蓝皮书作者 · 分享小白能照着做的硬件项目\n🎬 新模型 · AI 视频 · AI 产品，真用过才写\n合作 wx：xiaomoboys · 邮箱：xiaomovps@gmail.com",
+          "facets": []
+        },
+        "location": "Osaka-shi Kita-ku, Osaka",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1572253121547735040/1788277477",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2006310479975858176/PWGiJqg9_200x200.jpg",
+        "joined": "Tue Sep 20 15:56:03 +0000 2022",
+        "protected": false,
+        "website": {
+          "url": "https://www.xiaomovps.com/",
+          "display_url": "xiaomovps.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "type": "profile"
+      },
+      "replies": 8,
+      "reposts": 3,
+      "likes": 78,
+      "bookmarks": 113,
+      "quotes": 3,
+      "embed_card": "summary_large_image",
+      "created_at": "Tue Dec 15 09:55:00 +0000 2026",
+      "created_timestamp": 1797328500,
+      "possibly_sensitive": false,
+      "views": 31795,
+      "is_note_tweet": true,
+      "community_note": null,
+      "lang": "zh",
+      "replying_to": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2132774782508888064",
+            "url": "https://pbs.twimg.com/media/HZkjXWFacAAwRlz.jpg?name=orig",
+            "width": 3012,
+            "height": 1692
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2132774782508888064",
+            "url": "https://pbs.twimg.com/media/HZkjXWFacAAwRlz.jpg?name=orig",
+            "width": 3012,
+            "height": 1692
+          }
+        ]
+      },
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "thread": null,
+  "author": {
+    "screen_name": "xiaomovps",
+    "url": "https://x.com/xiaomovps",
+    "id": "1572253121547735040",
+    "followers": 21400,
+    "following": 402,
+    "likes": 7818,
+    "media_count": 1733,
+    "statuses": 10504,
+    "name": "小墨同学",
+    "description": "🔧 AI 硬件 + Agent 实操｜ESP32 / Pi / Grok Bot\n📘 Pi 蓝皮书作者 · 分享小白能照着做的硬件项目\n🎬 新模型 · AI 视频 · AI 产品，真用过才写\n合作 wx：xiaomoboys · 邮箱：xiaomovps@gmail.com",
+    "raw_description": {
+      "text": "🔧 AI 硬件 + Agent 实操｜ESP32 / Pi / Grok Bot\n📘 Pi 蓝皮书作者 · 分享小白能照着做的硬件项目\n🎬 新模型 · AI 视频 · AI 产品，真用过才写\n合作 wx：xiaomoboys · 邮箱：xiaomovps@gmail.com",
+      "facets": []
+    },
+    "location": "Osaka-shi Kita-ku, Osaka",
+    "banner_url": "https://pbs.twimg.com/profile_banners/1572253121547735040/1788277477",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2006310479975858176/PWGiJqg9_200x200.jpg",
+    "joined": "Tue Sep 20 15:56:03 +0000 2022",
+    "protected": false,
+    "website": {
+      "url": "https://www.xiaomovps.com/",
+      "display_url": "xiaomovps.com"
+    },
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "type": "profile"
+  },
+  "code": 200
+}

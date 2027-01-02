@@ -1,0 +1,158 @@
+{
+  "status": {
+    "type": "status",
+    "url": "https://x.com/0xjackkk/status/2138857677157793834",
+    "id": "2138857677157793834",
+    "text": "我靠 都2027了 还再死磕 @poteto 十个月前那个老仓库？\n\n那还是 Grok 4.3 时期的 Harness，真别被标题党带偏，把自己的工作流给搞砸了。\n\nCursor 官方团队真正在持续更新的干货仓库其实在这几个地方：\n\n1. 官方 Cursor Cookbook（上周刚更新）\nhttps://github.com/cursor/cookbook\n\n2. 真正的 Cursor Software Factory（上周刚更新）\nhttps://github.com/cursor/cookbook/tree/main/software-factory/agent-readiness\n\n3. Cursor Plugins（几小时前刚更新）\nhttps://github.com/cursor/plugins\n\n4. harness/pstack（本月更新，已开放让 pstack 跑在 Claude Code 等其他运行时上）\nhttps://github.com/cursor/plugins/tree/main/harness/pstack\n\n说白了，平时只要盯紧 Cookbook 和 Plugins 这两个仓库的动静就完全够了。\n\nCursor 团队 9 月之前还挺勤快地写研究博客，最近大概是忙飞了，好久没怎么发新文章了。",
+    "raw_text": {
+      "text": "我靠 都2027了 还再死磕 @poteto 十个月前那个老仓库？\n\n那还是 Grok 4.3 时期的 Harness，真别被标题党带偏，把自己的工作流给搞砸了。\n\nCursor 官方团队真正在持续更新的干货仓库其实在这几个地方：\n\n1. 官方 Cursor Cookbook（上周刚更新）\nhttps://t.co/FU4gj01jut\n\n2. 真正的 Cursor Software Factory（上周刚更新）\nhttps://t.co/BuAtVl0yJH\n\n3. Cursor Plugins（几小时前刚更新）\nhttps://t.co/5JkIr41Jsh\n\n4. harness/pstack（本月更新，已开放让 pstack 跑在 Claude Code 等其他运行时上）\nhttps://t.co/zWKxfPVcHN\n\n说白了，平时只要盯紧 Cookbook 和 Plugins 这两个仓库的动静就完全够了。\n\nCursor 团队 9 月之前还挺勤快地写研究博客，最近大概是忙飞了，好久没怎么发新文章了。",
+      "display_text_range": [
+        0,
+        462
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            15,
+            22
+          ],
+          "original": "poteto",
+          "id": "2832427459"
+        },
+        {
+          "type": "url",
+          "indices": [
+            146,
+            169
+          ],
+          "original": "https://t.co/FU4gj01jut",
+          "replacement": "https://github.com/cursor/cookbook",
+          "display": "github.com/cursor/cookbook"
+        },
+        {
+          "type": "url",
+          "indices": [
+            209,
+            232
+          ],
+          "original": "https://t.co/BuAtVl0yJH",
+          "replacement": "https://github.com/cursor/cookbook/tree/main/software-factory/agent-readiness",
+          "display": "github.com/cursor/cookboo…"
+        },
+        {
+          "type": "url",
+          "indices": [
+            261,
+            284
+          ],
+          "original": "https://t.co/5JkIr41Jsh",
+          "replacement": "https://github.com/cursor/plugins",
+          "display": "github.com/cursor/plugins"
+        },
+        {
+          "type": "url",
+          "indices": [
+            345,
+            368
+          ],
+          "original": "https://t.co/zWKxfPVcHN",
+          "replacement": "https://github.com/cursor/plugins/tree/main/harness/pstack",
+          "display": "github.com/cursor/plugins…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "0xjackkk",
+      "url": "https://x.com/0xjackkk",
+      "id": "1303475034627825664",
+      "followers": 23701,
+      "following": 1429,
+      "likes": 3572,
+      "media_count": 1880,
+      "statuses": 199564,
+      "name": "贝吉塔Again™",
+      "description": "成都｜Crypto｜AI\n又来一遍。\n这次争取不归零。\nOnchain / Life / Random thoughts",
+      "raw_description": {
+        "text": "成都｜Crypto｜AI\n又来一遍。\n这次争取不归零。\nOnchain / Life / Random thoughts",
+        "facets": []
+      },
+      "location": "📍Chengdu",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1303475034627825664/1790978657",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2106143207369195522/0FLfOZz2_200x200.jpg",
+      "joined": "Tue Sep 08 23:27:27 +0000 2020",
+      "protected": false,
+      "website": {
+        "url": "https://vpsding.com/",
+        "display_url": "vpsding.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 2,
+    "reposts": 4,
+    "likes": 167,
+    "bookmarks": 269,
+    "quotes": 1,
+    "embed_card": "tweet",
+    "created_at": "Fri Jan 01 04:39:42 +0000 2027",
+    "created_timestamp": 1798778382,
+    "possibly_sensitive": false,
+    "views": 20782,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "zh",
+    "replying_to": null,
+    "media": {},
+    "card": {
+      "url": "https://t.co/QFzmUPXu0y",
+      "title": "GitHub - cursor/cookbook",
+      "description": "Contribute to cursor/cookbook development by creating an account on GitHub.",
+      "domain": "github.com",
+      "image": {
+        "width": 400,
+        "height": 400,
+        "url": "https://pbs.twimg.com/card_img/2136881939860901888/QAMNECW1?format=png&name=420x420_2"
+      }
+    },
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "thread": null,
+  "author": {
+    "screen_name": "0xjackkk",
+    "url": "https://x.com/0xjackkk",
+    "id": "1303475034627825664",
+    "followers": 23701,
+    "following": 1429,
+    "likes": 3572,
+    "media_count": 1880,
+    "statuses": 199564,
+    "name": "贝吉塔Again™",
+    "description": "成都｜Crypto｜AI\n又来一遍。\n这次争取不归零。\nOnchain / Life / Random thoughts",
+    "raw_description": {
+      "text": "成都｜Crypto｜AI\n又来一遍。\n这次争取不归零。\nOnchain / Life / Random thoughts",
+      "facets": []
+    },
+    "location": "📍Chengdu",
+    "banner_url": "https://pbs.twimg.com/profile_banners/1303475034627825664/1790978657",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2106143207369195522/0FLfOZz2_200x200.jpg",
+    "joined": "Tue Sep 08 23:27:27 +0000 2020",
+    "protected": false,
+    "website": {
+      "url": "https://vpsding.com/",
+      "display_url": "vpsding.com"
+    },
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "type": "profile"
+  },
+  "code": 200
+}

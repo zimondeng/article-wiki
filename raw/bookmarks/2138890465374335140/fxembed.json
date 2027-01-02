@@ -1,0 +1,219 @@
+{
+  "status": {
+    "type": "status",
+    "url": "https://x.com/zcswl7961/status/2138890465374335140",
+    "id": "2138890465374335140",
+    "text": "面了一圈 AI 工程岗，发现大家做 Agent 最容易栽在同一个地方：改了一版 Prompt 觉得挺好就上线，结果老业务悄悄崩了一片——因为压根没建 Eval。\n\n我把 @systemdesignone 最新一期《10 个必懂的 AI 评测概念》全拆透，浓缩成了这 4 页暖米纸速查手册，面试和上线直接照抄：\n\n• p.1 全景闭环：10 大概念四层地图（附公开榜污染避坑：OpenAI 今年 2 月已停报 SWE-bench Verified）\n• p.2 Rubric 与裁判：客服退款实战判分 + LLM-as-Judge 的 5 大隐藏偏见怎么解毒\n• p.3 RAG 与 Agent：别再笼统写“准确率 95%”！10 个检索/生成核心指标 + Agent 轨迹录播 5 维评分\n• p.4 CI 回归与护栏：怎么防最隐蔽的 Judge Drift（裁判漂移），以及在线护栏的误杀/漏放/延迟平衡",
+    "raw_text": {
+      "text": "面了一圈 AI 工程岗，发现大家做 Agent 最容易栽在同一个地方：改了一版 Prompt 觉得挺好就上线，结果老业务悄悄崩了一片——因为压根没建 Eval。\n\n我把 @systemdesignone 最新一期《10 个必懂的 AI 评测概念》全拆透，浓缩成了这 4 页暖米纸速查手册，面试和上线直接照抄：\n\n• p.1 全景闭环：10 大概念四层地图（附公开榜污染避坑：OpenAI 今年 2 月已停报 SWE-bench Verified）\n• p.2 Rubric 与裁判：客服退款实战判分 + LLM-as-Judge 的 5 大隐藏偏见怎么解毒\n• p.3 RAG 与 Agent：别再笼统写“准确率 95%”！10 个检索/生成核心指标 + Agent 轨迹录播 5 维评分\n• p.4 CI 回归与护栏：怎么防最隐蔽的 Judge Drift（裁判漂移），以及在线护栏的误杀/漏放/延迟平衡",
+      "display_text_range": [
+        0,
+        403
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            85,
+            101
+          ],
+          "original": "systemdesignone",
+          "id": "1646445864796184578"
+        },
+        {
+          "type": "media",
+          "indices": [
+            170,
+            193
+          ],
+          "id": "2138633803140681729",
+          "display": "pic.x.com/QxHTnCsRQ0",
+          "original": "https://t.co/QxHTnCsRQ0",
+          "replacement": "https://x.com/zcswl7961/status/2138890465374335140/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            170,
+            193
+          ],
+          "id": "2138633803174154240",
+          "display": "pic.x.com/QxHTnCsRQ0",
+          "original": "https://t.co/QxHTnCsRQ0",
+          "replacement": "https://x.com/zcswl7961/status/2138890465374335140/photo/2"
+        },
+        {
+          "type": "media",
+          "indices": [
+            170,
+            193
+          ],
+          "id": "2138633803140648961",
+          "display": "pic.x.com/QxHTnCsRQ0",
+          "original": "https://t.co/QxHTnCsRQ0",
+          "replacement": "https://x.com/zcswl7961/status/2138890465374335140/photo/3"
+        },
+        {
+          "type": "media",
+          "indices": [
+            170,
+            193
+          ],
+          "id": "2138633803144761344",
+          "display": "pic.x.com/QxHTnCsRQ0",
+          "original": "https://t.co/QxHTnCsRQ0",
+          "replacement": "https://x.com/zcswl7961/status/2138890465374335140/photo/4"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "zcswl7961",
+      "url": "https://x.com/zcswl7961",
+      "id": "976415723873492992",
+      "followers": 8252,
+      "following": 3957,
+      "likes": 8639,
+      "media_count": 365,
+      "statuses": 16625,
+      "name": "老Z · 后端与AI工程",
+      "description": "🛠️ 十年后端·大数据底座· 一线 TL\n🤖 Agent 架构 | 简历面试 | AI 干货分享\n💡 见解 · 碎碎念 · 偶尔暴论",
+      "raw_description": {
+        "text": "🛠️ 十年后端·大数据底座· 一线 TL\n🤖 Agent 架构 | 简历面试 | AI 干货分享\n💡 见解 · 碎碎念 · 偶尔暴论",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/976415723873492992/1792244318",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2111456142660599808/giOJ3n12_200x200.jpg",
+      "joined": "Wed Mar 21 11:10:24 +0000 2018",
+      "protected": false,
+      "website": {
+        "url": "https://zcswl7961.duckdns.org",
+        "display_url": "zcswl7961.duckdns.org"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 3,
+    "reposts": 2,
+    "likes": 12,
+    "bookmarks": 10,
+    "quotes": 0,
+    "embed_card": "summary_large_image",
+    "created_at": "Fri Jan 01 06:50:00 +0000 2027",
+    "created_timestamp": 1798786200,
+    "possibly_sensitive": false,
+    "views": 600,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "zh",
+    "replying_to": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2138633803140681729",
+          "url": "https://pbs.twimg.com/media/Ha30HOzX0AEcqos.jpg?name=orig",
+          "width": 900,
+          "height": 1200
+        },
+        {
+          "type": "photo",
+          "id": "2138633803174154240",
+          "url": "https://pbs.twimg.com/media/Ha30HO7WkAA5z-j.jpg?name=orig",
+          "width": 900,
+          "height": 1200
+        },
+        {
+          "type": "photo",
+          "id": "2138633803140648961",
+          "url": "https://pbs.twimg.com/media/Ha30HOzXUAE3IW5.jpg?name=orig",
+          "width": 900,
+          "height": 1200
+        },
+        {
+          "type": "photo",
+          "id": "2138633803144761344",
+          "url": "https://pbs.twimg.com/media/Ha30HO0WEAA-ciX.jpg?name=orig",
+          "width": 900,
+          "height": 1200
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2138633803140681729",
+          "url": "https://pbs.twimg.com/media/Ha30HOzX0AEcqos.jpg?name=orig",
+          "width": 900,
+          "height": 1200
+        },
+        {
+          "type": "photo",
+          "id": "2138633803174154240",
+          "url": "https://pbs.twimg.com/media/Ha30HO7WkAA5z-j.jpg?name=orig",
+          "width": 900,
+          "height": 1200
+        },
+        {
+          "type": "photo",
+          "id": "2138633803140648961",
+          "url": "https://pbs.twimg.com/media/Ha30HOzXUAE3IW5.jpg?name=orig",
+          "width": 900,
+          "height": 1200
+        },
+        {
+          "type": "photo",
+          "id": "2138633803144761344",
+          "url": "https://pbs.twimg.com/media/Ha30HO0WEAA-ciX.jpg?name=orig",
+          "width": 900,
+          "height": 1200
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/2138890465374335140/Ha30HOzX0AEcqos/Ha30HO7WkAA5z-j/Ha30HOzXUAE3IW5/Ha30HO0WEAA-ciX",
+          "webp": "https://mosaic.fxtwitter.com/webp/2138890465374335140/Ha30HOzX0AEcqos/Ha30HO7WkAA5z-j/Ha30HOzXUAE3IW5/Ha30HO0WEAA-ciX"
+        }
+      }
+    },
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "thread": null,
+  "author": {
+    "screen_name": "zcswl7961",
+    "url": "https://x.com/zcswl7961",
+    "id": "976415723873492992",
+    "followers": 8252,
+    "following": 3957,
+    "likes": 8639,
+    "media_count": 365,
+    "statuses": 16625,
+    "name": "老Z · 后端与AI工程",
+    "description": "🛠️ 十年后端·大数据底座· 一线 TL\n🤖 Agent 架构 | 简历面试 | AI 干货分享\n💡 见解 · 碎碎念 · 偶尔暴论",
+    "raw_description": {
+      "text": "🛠️ 十年后端·大数据底座· 一线 TL\n🤖 Agent 架构 | 简历面试 | AI 干货分享\n💡 见解 · 碎碎念 · 偶尔暴论",
+      "facets": []
+    },
+    "location": "",
+    "banner_url": "https://pbs.twimg.com/profile_banners/976415723873492992/1792244318",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2111456142660599808/giOJ3n12_200x200.jpg",
+    "joined": "Wed Mar 21 11:10:24 +0000 2018",
+    "protected": false,
+    "website": {
+      "url": "https://zcswl7961.duckdns.org",
+      "display_url": "zcswl7961.duckdns.org"
+    },
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "type": "profile"
+  },
+  "code": 200
+}

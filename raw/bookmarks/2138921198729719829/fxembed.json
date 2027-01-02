@@ -1,0 +1,138 @@
+{
+  "status": {
+    "type": "status",
+    "url": "https://x.com/mattpocockuk/status/2138921198729719829",
+    "id": "2138921198729719829",
+    "text": "7 things I messed about while I was away on pat leave:\n\n1. Formal verification (TLA+, Quint etc) seems fantastic but there are many pitfalls. But there's a variant of SDD in there I can really get behind. Layer property testing on top to prevent spec drift and you've got a stew going.\n\n2. Built https://github.com/mattpocock/cookout, a collaboration board for your agents (local or remote!). It has run 100% of my agent sessions since late November.\n\n3. Trialled replacing all blocking code review with decision reviews. https://github.com/mattpocock/skills/pull/1622 It makes decisions, not code, the unit of review. Loving it so far but needs tuning.\n\n4. Ran a huge long-running experiment to find an autocompaction window I was happy with. 300K on Opus 5.6 seems great. /chief-of-staff is now /ea, by the way.\n\n5. Had a lot of time to nail the VECTOR method - my 6-step process for delegating non-coding work to AI. More details soon.\n\n6. I successfully didn't log into X for a month and didn't miss it. An agent (on cookout) ran daily and curated me a playlist of talks which I watched religiously. I feel MORE up to date than when I was checking X daily (the playlist: https://www.youtube.com/watch?v=dYh7TQkuYFE&list=PLCHWqXZ-4dH0)\n\n7. I made big plans for this year. 2027 is going to be great.",
+    "raw_text": {
+      "text": "7 things I messed about while I was away on pat leave:\n\n1. Formal verification (TLA+, Quint etc) seems fantastic but there are many pitfalls. But there's a variant of SDD in there I can really get behind. Layer property testing on top to prevent spec drift and you've got a stew going.\n\n2. Built https://t.co/6Hu2zRYUnS, a collaboration board for your agents (local or remote!). It has run 100% of my agent sessions since late November.\n\n3. Trialled replacing all blocking code review with decision reviews. https://t.co/2Hnsr0yqqE It makes decisions, not code, the unit of review. Loving it so far but needs tuning.\n\n4. Ran a huge long-running experiment to find an autocompaction window I was happy with. 300K on Opus 5.6 seems great. /chief-of-staff is now /ea, by the way.\n\n5. Had a lot of time to nail the VECTOR method - my 6-step process for delegating non-coding work to AI. More details soon.\n\n6. I successfully didn't log into X for a month and didn't miss it. An agent (on cookout) ran daily and curated me a playlist of talks which I watched religiously. I feel MORE up to date than when I was checking X daily (the playlist: https://t.co/iwBZlZn2Px)\n\n7. I made big plans for this year. 2027 is going to be great.",
+      "display_text_range": [
+        0,
+        1225
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            296,
+            319
+          ],
+          "original": "https://t.co/6Hu2zRYUnS",
+          "replacement": "https://github.com/mattpocock/cookout",
+          "display": "github.com/mattpocock/coo…"
+        },
+        {
+          "type": "url",
+          "indices": [
+            508,
+            531
+          ],
+          "original": "https://t.co/2Hnsr0yqqE",
+          "replacement": "https://github.com/mattpocock/skills/pull/1622",
+          "display": "github.com/mattpocock/ski…"
+        },
+        {
+          "type": "url",
+          "indices": [
+            1138,
+            1161
+          ],
+          "original": "https://t.co/iwBZlZn2Px",
+          "replacement": "https://www.youtube.com/watch?v=dYh7TQkuYFE&list=PLCHWqXZ-4dH0",
+          "display": "youtube.com/watch?v=dYh7TQ…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "mattpocockuk",
+      "url": "https://x.com/mattpocockuk",
+      "id": "346640777",
+      "followers": 423698,
+      "following": 819,
+      "likes": 65561,
+      "media_count": 2789,
+      "statuses": 37776,
+      "name": "Matt Pocock",
+      "description": "I teach devs for a living. Author of Total TypeScript and AI Hero. Ex-@vercel. Used to be a voice coach.",
+      "raw_description": {
+        "text": "I teach devs for a living. Author of Total TypeScript and AI Hero. Ex-@vercel. Used to be a voice coach.",
+        "facets": []
+      },
+      "location": "Oxford, England",
+      "banner_url": "https://pbs.twimg.com/profile_banners/346640777/1779721449",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1666460461884211204/SmBm505D_200x200.jpg",
+      "joined": "Mon Aug 01 16:08:26 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://aihero.dev",
+        "display_url": "aihero.dev"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "type": "profile"
+    },
+    "replies": 199,
+    "reposts": 180,
+    "likes": 3748,
+    "bookmarks": 5634,
+    "quotes": 42,
+    "embed_card": "tweet",
+    "created_at": "Fri Jan 01 08:52:07 +0000 2027",
+    "created_timestamp": 1798793527,
+    "views": 292664,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "media": {},
+    "card": {
+      "url": "https://github.com/mattpocock/cookout",
+      "title": "GitHub - mattpocock/cookout",
+      "description": "Contribute to mattpocock/cookout development by creating an account on GitHub.",
+      "domain": "github.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2138284471380058112/sPovZ2hW?format=jpg&name=800x419"
+      }
+    },
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "thread": null,
+  "author": {
+    "screen_name": "mattpocockuk",
+    "url": "https://x.com/mattpocockuk",
+    "id": "346640777",
+    "followers": 423698,
+    "following": 819,
+    "likes": 65561,
+    "media_count": 2789,
+    "statuses": 37776,
+    "name": "Matt Pocock",
+    "description": "I teach devs for a living. Author of Total TypeScript and AI Hero. Ex-@vercel. Used to be a voice coach.",
+    "raw_description": {
+      "text": "I teach devs for a living. Author of Total TypeScript and AI Hero. Ex-@vercel. Used to be a voice coach.",
+      "facets": []
+    },
+    "location": "Oxford, England",
+    "banner_url": "https://pbs.twimg.com/profile_banners/346640777/1779721449",
+    "avatar_url": "https://pbs.twimg.com/profile_images/1666460461884211204/SmBm505D_200x200.jpg",
+    "joined": "Mon Aug 01 16:08:26 +0000 2011",
+    "protected": false,
+    "website": {
+      "url": "https://aihero.dev",
+      "display_url": "aihero.dev"
+    },
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "type": "profile"
+  },
+  "code": 200
+}
